@@ -1,1 +1,1 @@
-Welcome to the hfs wiki!
+no content yet
