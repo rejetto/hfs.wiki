@@ -1,3 +1,27 @@
 HFS 3 customization is very different and not compatible with things made for HFS 2.
 You can do less things, but it's because old system was very easy to break at each update.
 Too much power = too much responsibilities.
+
+Customization capabilities are work-in-progress. Feel free to suggest things.
+
+Current capabilities are mostly based on style rules.
+You can freely add style by going to `Admin-panel > Configuration > Custom header` and adding a <style> tag, with anything in it.
+Example:
+```
+<style>
+#root { background: red }
+</style>
+```
+
+We have currently no documentation on classes and IDs, so please inspect the DOM with your browser to figure out the rules you need (right click > inspect).
+
+## Images
+
+To include images you have few options
+- with a hidden folder:
+  - put your image files in a folder, like "images"
+  - share it in the VFS
+  - remove visibility (Who can see: none)
+  - now you can refer to these files in your html/style, because they are accessible like `/images/logo.png`
+- [embed small files in style](https://css-tricks.com/data-uris/)
+- use emoji
