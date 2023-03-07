@@ -25,3 +25,19 @@ To include images you have few options
   - now you can refer to these files in your html/style, because they are accessible like `/images/logo.png`
 - [embed small files in style](https://css-tricks.com/data-uris/)
 - use emoji
+
+## Examples
+
+### Adding text to login dialog
+
+To get a result like this
+
+<img width="263" alt="image" src="https://user-images.githubusercontent.com/1367199/223429370-d08e9ada-cf7c-472b-b5fe-93c62e46a024.png">
+
+You can add this custom html in "top"
+
+    <style>
+    .dialog-login form::before {
+      content: "My test"
+    }
+    </style>
