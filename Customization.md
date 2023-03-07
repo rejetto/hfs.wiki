@@ -5,7 +5,7 @@ Too much power = too much responsibilities.
 Customization capabilities are work-in-progress. Feel free to suggest things.
 
 Current capabilities are mostly based on style rules.
-You can freely add style by going to `Admin-panel > Configuration > Custom header` and adding a <style> tag, with anything in it.
+You can freely add style by going to `Admin-panel > Custom HTML`, select an adequate section like `top`, and adding a <style> tag, with anything in it.
 Example:
 ```
 <style>
