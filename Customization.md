@@ -15,7 +15,7 @@ Example:
 
 We have currently no documentation on classes and IDs, so please inspect the DOM with your browser to figure out the rules you need (right click > inspect).
 
-Please note we are using some css variables like `--bg` `--text` `--button-bg` that can make your work much easier. Have a look at [example](#blue-background).
+Please note we are using some css variables like `--bg` `--text` `--button-bg` that can make your work much easier. Have a look at [blue background example](#blue-background).
 
 ## Images
 
