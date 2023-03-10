@@ -7,13 +7,28 @@ Customization capabilities are work-in-progress. Feel free to suggest things.
 Current capabilities are mostly based on style rules.
 You can freely add style by going to `Admin-panel > Custom HTML`, select an adequate section like `top`, and adding a <style> tag, with anything in it.
 Example:
-```
+```html
 <style>
 #root { background: red }
 </style>
 ```
 
 We have currently no documentation on classes and IDs, so please inspect the DOM with your browser to figure out the rules you need (right click > inspect).
+
+Please note we are using some css variables like `--bg` `--text` `--button-bg` that can make your work much easier.
+For example, if you want your background to be blue, you can try this
+
+```html
+<style>
+:root { --bg: #258; --text: #fff; }
+a { color: #fff; text-decoration: underline; }
+</style>
+```
+
+and the result will look like this
+
+<img width="571" alt="image" src="https://user-images.githubusercontent.com/1367199/224294076-758d7e9f-e52d-4c1b-a6a3-db4aa7c1d722.png">
+
 
 ## Images
 
@@ -35,9 +50,10 @@ To get a result like this
 <img width="263" alt="image" src="https://user-images.githubusercontent.com/1367199/223429370-d08e9ada-cf7c-472b-b5fe-93c62e46a024.png">
 
 You can add this custom html in "top"
-
+```html
     <style>
     .dialog-login form::before {
       content: "My test"
     }
     </style>
+```
