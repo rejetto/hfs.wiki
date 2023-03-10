@@ -15,20 +15,7 @@ Example:
 
 We have currently no documentation on classes and IDs, so please inspect the DOM with your browser to figure out the rules you need (right click > inspect).
 
-Please note we are using some css variables like `--bg` `--text` `--button-bg` that can make your work much easier.
-For example, if you want your background to be blue, you can try this
-
-```html
-<style>
-:root { --bg: #258; --text: #fff; }
-a { color: #fff; text-decoration: underline; }
-</style>
-```
-
-and the result will look like this
-
-<img width="571" alt="image" src="https://user-images.githubusercontent.com/1367199/224294076-758d7e9f-e52d-4c1b-a6a3-db4aa7c1d722.png">
-
+Please note we are using some css variables like `--bg` `--text` `--button-bg` that can make your work much easier. Have a look at [example](#blue-background).
 
 ## Images
 
@@ -57,3 +44,18 @@ You can add this custom html in "top"
     }
     </style>
 ```
+
+### Blue background
+
+in "top" add this
+```html
+<style>
+:root { --bg: #258; --text: #fff; }
+a { color: #fff; text-decoration: underline; }
+</style>
+```
+
+We are using underline to distinguish links that are in this example same color as normal text.
+The result will look like this
+
+<img width="571" alt="image" src="https://user-images.githubusercontent.com/1367199/224294076-758d7e9f-e52d-4c1b-a6a3-db4aa7c1d722.png">
