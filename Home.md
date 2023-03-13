@@ -1,1 +1,2 @@
 * [Customization](customization)
+* [Translation](Translation)
