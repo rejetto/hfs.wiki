@@ -4,6 +4,7 @@ Translation in HFS 3 has become much more convenient and easier, since for this 
 {
     "author": "IlyaBOT",
     "version": 1.0,
+    "hfs_version": "0.39.0",
     "translate": {
         "Select": "Select",
         "n_files": "{n} files",
