@@ -16,5 +16,19 @@ Translation in HFS 3 has become much more convenient and easier, since for this 
     }
 }
 ```
-## List of almost all phrases (Relevant at the time of writing):
-`"Select", "n_files", "n_folders", "filter_count", "select_count", "filter_placeholder", "Select some files", "zip_checkboxes", "zip_tooltip_selected", "zip_tooltip_whole", "zip_confirm_search", "zip_confirm_folder", "select_tooltip", "delete_hint", "delete_confirm", "delete_completed", "delete_failed", "delete_select", "Delete", "Options", "Search", "search_msg", "Searching", "Searched", "Clear search", "Interrupted", "stopped_before", "empty_list", "filter_none", "not_found", "Login", "Username", "Continue", "login_untrusted", "login_bad_credentials", "login_bad_cookies", "User panel", "Change password", "enter_pass", "enter_pass2", "pass2_mismatch", "password_changed", "Logout", "connection error", "Full timestamp", "Search was interrupted", "Stop list", "Upload", "upload_starting", "wrong_account", "no_upload_here", "Create folder", "Pick files", "Pick folder", "send_files", "Clear", "failed_upload", "confirm_resume", "file too large", "Upload error", "Enter folder name", "Succesfully created", "enter_folder", "folder_exists", "finished", "Sort by", "name", "extension", "size", "time", "Invert order", "Folders first", "Numeric names", "theme", "auto", "light", "dark", "parent folder", "Confirm", "Don't", "Warning", "Error", "Unauthorized", "Forbidden", "Not found", "Server error", "Hits "`
+## To start translating:
+[Download the english file](https://raw.githubusercontent.com/rejetto/hfs/main/langs/hfs-lang-en.json) as a starting point.
+Rename the file changing the "en" part with [your language's 2-letter code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). 
+
+The file syntax is JSON, and the translation syntax is ICU. When you see curly braces like `{n}`,
+that's a variable, like a number, always changing. Commands within curly braces MUST NOT be translated,
+like `plural`.
+
+The way plural works in your language is probably different from english, so if you don't get the results you need,
+you may need to make some changes.
+[Refer to this guide](https://formatjs.io/docs/core-concepts/icu-syntax/#plural-format) to know your options.
+
+Always check your file is working good before submitting.
+When you are sure it's good, you can publish it. The easiest way is to [open an issue](https://github.com/rejetto/hfs/issues/new)
+and attach your file (you may need to zip it, first).
+We will include it in our folder.
