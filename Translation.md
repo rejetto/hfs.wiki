@@ -1,4 +1,4 @@
-First, check if your language is already available, looking at [this list](https://github.com/rejetto/hfs/tree/main/langs).
+First, check if your language is already available, looking at [this list](Available-languages).
 
 If your language is missing, [download then english file](https://raw.githubusercontent.com/rejetto/hfs/main/langs/hfs-lang-en.json) as a starting point.
 Rename the file changing the "en" part with [your language's 2-letter code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). 
