@@ -1,6 +1,8 @@
-<img width="260" alt="image" src="https://user-images.githubusercontent.com/1367199/227746253-d88c4b39-553d-4af8-959f-26179f73e63b.png">
-
 This option decides how the user will get the file menu, the menu with actions for the file.
+This is how it appears in the options page:
+
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/1367199/227746253-d88c4b39-553d-4af8-959f-26179f73e63b.png">
+
 By default it will be accessible just by clicking on the name of the file, like this:
 
 https://user-images.githubusercontent.com/1367199/227746294-2802f35e-00a0-4ad1-804c-76783f944703.mov
