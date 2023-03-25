@@ -14,3 +14,5 @@ https://user-images.githubusercontent.com/1367199/227746282-cebc367d-a5bf-44c0-a
 In this example the "play audio" entry is offered by a plugin.
 
 If adequate permissions are set, you will find in the menu also a "delete" entry.
+
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/1367199/227746885-56a77088-c282-4059-939b-49baf6e3ee9e.png">
