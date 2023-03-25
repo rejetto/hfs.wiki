@@ -11,3 +11,6 @@ But you may want to leave the name/link to behave the standard way (that is dete
 
 https://user-images.githubusercontent.com/1367199/227746282-cebc367d-a5bf-44c0-ad18-845f2957d751.mov
 
+In this example the "play audio" entry is offered by a plugin.
+
+If adequate permissions are set you will find in the menu also a "delete" entry.
