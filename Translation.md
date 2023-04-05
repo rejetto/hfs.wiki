@@ -1,9 +1,7 @@
-First, check if your language is already available, looking at [this list](Available-languages).
+If your language is still not included missing, [download then english file](https://raw.githubusercontent.com/rejetto/hfs/main/src/langs/hfs-lang-en.json) as a starting point.
+Rename the file by changing the "en" part with [your language's 2-letter code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). 
 
-If your language is missing, [download then english file](https://raw.githubusercontent.com/rejetto/hfs/main/langs/hfs-lang-en.json) as a starting point.
-Rename the file changing the "en" part with [your language's 2-letter code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). 
-
-The file is a simple text file, the general syntax is JSON, and each sentence syntax is ICU. When you see curly braces like `{n}`,
+The file is a text file with JSON syntax, and each sentence syntax is ICU. When you see curly braces like `{n}`,
 that's a variable, like a number, always changing. Commands within curly braces MUST NOT be translated,
 like `plural`.
 
