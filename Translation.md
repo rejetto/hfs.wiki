@@ -1,4 +1,4 @@
-If your language is still not included missing, [download then english file](https://raw.githubusercontent.com/rejetto/hfs/main/src/langs/hfs-lang-en.json) as a starting point.
+If your language is still not included missing, [download then english file](https://github.com/rejetto/hfs/blob/main/src/langs/hfs-lang-en.json?raw=true) as a starting point.
 Rename the file by changing the "en" part with [your language's 2-letter code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). 
 
 The file is a text file with JSON syntax, and each sentence syntax is ICU. When you see curly braces like `{n}`,
