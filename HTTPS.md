@@ -10,9 +10,10 @@ But this easy solution has the downside of showing an ugly warning to the final 
 
 https://user-images.githubusercontent.com/1367199/236456903-688c8b3c-0f81-479d-87ca-7e3e251a70a7.mp4
 
-You can get a better certificate, one that shows no warning, and feed it to HFS. There are several companies selling certificates, but you can get one for free at https://letsencrypt.org/ .
+You can avoid this warning by getting a better certificate. There are several companies selling certificates, but you can get one for free at https://letsencrypt.org/ . Once you get your certificate, don't forget to set it in HFS.
 
-A certificate file comes with another file called "private key".
+A certificate comes with another file called "private key". Both files of the pair must be set in HFS.
+
 It's very important to keep these files private, so never have them in your "shared files".
 
 
