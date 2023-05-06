@@ -5,7 +5,7 @@ That's why, when you activate HTTPS in the Admin-panel, you get something like t
 
 <img width="408" alt="image" src="https://user-images.githubusercontent.com/1367199/236457186-b8e12dfd-1432-4d69-9d90-adcbcddb099d.png">
 
-The easy way is to let HFS automatically make a basic certificate (clicking the "make one" link).
+The *easy* way is to let HFS automatically make a basic certificate, just by clicking the "make one" link.
 But this easy solution has the downside of showing an ugly warning to the final user
 
 https://user-images.githubusercontent.com/1367199/236456903-688c8b3c-0f81-479d-87ca-7e3e251a70a7.mp4
