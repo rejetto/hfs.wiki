@@ -1,7 +1,7 @@
 # Certificate
 
-HTTPS cannot work without a "certificate" in a file.
-That's why when you activate HTTPS in the Admin-panel you get something like this
+HTTPS cannot work without a "certificate" file.
+That's why, when you activate HTTPS in the Admin-panel, you get something like this:
 
 <img width="408" alt="image" src="https://user-images.githubusercontent.com/1367199/236457186-b8e12dfd-1432-4d69-9d90-adcbcddb099d.png">
 
