@@ -1,6 +1,5 @@
-* [Customization](customization)
-* [Available languages](Available-languages)
-* [Translation](Translation)
-* ["Access file menu" option](Access-file-menu-option)
-* [Proxy warning](Proxy-warning)
-* [Reverse proxy](Reverse-proxy)
+# Guide to HFS
+
+We just started, only a few topics are already covered.
+
+Check the list of available pages on the box next to this.
