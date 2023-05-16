@@ -30,39 +30,18 @@ To include images you have few options
 
 ## Examples
 
-### Adding text to login dialog
+### Adding text or image to login dialog
 
-To get a result like this (screenshot taken with dark theme)
+You can add any text ("My test" in the example) and get something like this (screenshot taken with dark theme)
 
 <img width="263" alt="image" src="https://user-images.githubusercontent.com/1367199/223429370-d08e9ada-cf7c-472b-b5fe-93c62e46a024.png">
 
-You can add this custom html in "top"
+Just add the text in custom-html, section "before login". But since it's HTML, you can get almost anything, like an image, with some basic code
 ```html
-    <style>
-    .login-dialog form::before {
-      content: "My test"
-    }
-    </style>
+<img src='http://rejetto.com/pics/rejetto.com.gif'>
 ```
-
-
-### Adding an image to login dialog
-
-For this kind of result (screenshot taken with dark them)
 
 <img width="311" alt="image" src="https://user-images.githubusercontent.com/1367199/231108676-951e50f1-561a-4e7d-847e-4af5935c4c28.png">
-
-You can add this custom html in "top" section
-
-```html
-<style>
-.login-dialog form {
-  background: no-repeat top center url(http://rejetto.com/pics/rejetto.com.gif);
-  background-size: contain;
-  padding-top: 100px;
-}
-</style>
-```
 
 In the example we are using a file hosted on another server.
 
