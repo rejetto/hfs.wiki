@@ -8,6 +8,13 @@ Select the folder and enter these rules in the Masks field
   can_read: false
 ```
 
+## Forbid zip files in a folder and its subfolders
+Select the folder and enter these rules in the Masks field
+```yaml
+"**.zip":
+  can_read: false
+```
+
 ## Allow zip files in a folder but not others
 Select the folder and enter these rules in the Masks field
 ```yaml
