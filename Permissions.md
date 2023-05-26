@@ -14,6 +14,7 @@ Select the folder and enter these rules in the Masks field
 "**.zip":
   can_read: false
 ```
+`**` is like `*` but applies to subfolders too.
 
 ## Allow zip files in a folder but not others
 Select the folder and enter these rules in the Masks field
