@@ -21,3 +21,5 @@ We will include it in our folder.
 
 Use [chatGPT](https://chat.openai.com/) or anything similar, and enter: `translate to vietnamese` (or whatever is your language) and then past the whole json.
 You will get a better starting point, save a lot of time, avoid confusion with the {n} syntax.
+
+If you cannot access chatGPT or a similar tool, ask on the forum and we'll do it for you. Just specify the target language.
