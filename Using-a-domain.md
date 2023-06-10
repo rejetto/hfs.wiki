@@ -1,18 +1,23 @@
+How to use a domain with HFS?
+
 First: be sure that your domain is correctly working.
 
-How to use a domain, even a third-level domain like the ones offered by No-ip, with HFS ?
-A domain is just a name for your IP address, so what you need to do is to replace the numeric ip in your HFS address.
+A domain is just a name/alias for your IP address, so what you need to do is to replace the numeric ip in your HFS address.
 
 Example:
 - your HFS is working on `http://1.2.3.4`
 - your domain is `gnappo.ddns.net`
 - then you can access your HFS on `http://gnappo.ddns.net`
 
-If you are using a custom port, you need to enter it together with the domain, for example: `gnappo.ddns.net:8011`
-
 That's it, you are done!
 
+As you can see, it's just another address, you don't need to do anything on HFS. The new address just works, provided that your domain is working correctly.
+
+If you are using a custom port, you need to enter it together with the domain, for example: `gnappo.ddns.net:8011`
+
 Please, notice that the numeric address still works, you can use both.
+
+The above applies also to dynamic domains like the ones offered by No-ip.
 
 # Optional step
 
