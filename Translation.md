@@ -1,5 +1,7 @@
-If your language is still not included missing, [download then english file](https://github.com/rejetto/hfs/blob/main/src/langs/hfs-lang-en.json?raw=true) as a starting point.
+If your language is still not included, [download then english file](https://github.com/rejetto/hfs/blob/main/src/langs/hfs-lang-en.json?raw=true) as a starting point.
 Rename the file by changing the "en" part with [your language's 2-letter code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). 
+
+Now you can translate in your language each line after the "translate" line, but just the parts after the `:`.
 
 The file is a text file with JSON syntax, and each sentence syntax is ICU. When you see curly braces like `{n}`,
 that's a variable, like a number, always changing. Commands within curly braces MUST NOT be translated,
@@ -9,26 +11,8 @@ The way plural works in your language is probably different from english, so if 
 you may need to make some changes.
 [Refer to this guide](https://formatjs.io/docs/core-concepts/icu-syntax/#plural-format) to know your options.
 
-Always check your file is working good before submitting.
+Always check your file is working good on your computer before submitting.
 If you see bad characters, verify your file is saved as UTF8.
 When you are sure it's good, you can publish it. The easiest way is to [open an issue](https://github.com/rejetto/hfs/issues/new)
-and attach your file (you may need to zip it, first).
+and attach your file (you may need to zip it, first, or rename it to `.txt` because github is not allowing `.json`).
 We will include it in our folder.
-
-This is what a translation file looks like
-```json
-{
-    "author": "IlyaBOT",
-    "version": 1.0,
-    "hfs_version": "0.39.0",
-    "translate": {
-        "Select": "Select",
-        "n_files": "{n} files",
-        "n_folders": "{n,plural, one{# folder} other{# folders}}",
-        "filter_count": "{n,plural, one{# element} other{# elements}}",
-        "select_count": "{n,plural, one{# select} other{# select}}",
-        "filter_placeholder": "Filter",
-        "Select some files": "Select some files"
-    }
-}
-```
