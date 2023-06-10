@@ -5,7 +5,7 @@ Now you can translate in your language each line after the "translate" line, but
 
 The file is a text file with JSON syntax, and each sentence syntax is ICU. When you see curly braces like `{n}`,
 that's a variable, like a number, always changing. Commands within curly braces MUST NOT be translated,
-like `plural`.
+like `plural`. Also `one` and `other` are commands, don't translate them!
 
 The way plural works in your language is probably different from english, so if you don't get the results you need,
 you may need to make some changes.
@@ -16,3 +16,8 @@ If you see bad characters, verify your file is saved as UTF8.
 When you are sure it's good, you can publish it. The easiest way is to [open an issue](https://github.com/rejetto/hfs/issues/new)
 and attach your file (you may need to zip it, first, or rename it to `.txt` because github is not allowing `.json`).
 We will include it in our folder.
+
+# Suggestion
+
+Use [chatGPT](https://chat.openai.com/) or anything similar, and enter: `translate to vietnamese` (or whatever is your language) and then past the whole json.
+You will get a better starting point, save a lot of time, avoid confusion with the {n} syntax.
