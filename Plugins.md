@@ -8,6 +8,8 @@ When installed, a plug-in is just a folder inside "plugins" folder.
 
 Under the hood, installing a plugin just means copying its folder inside `plugins` folder. Deleting that folder will uninstall it.
 
+If the name of the folder ends with `-disabled`, HFS will just ignore it.
+
 # Online directory
 
 This is where HFS finds plugins online: https://github.com/search?q=topic%3Ahfs-plugin&type=repositories
