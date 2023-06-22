@@ -1,5 +1,0 @@
-- [简体中文](https://raw.githubusercontent.com/rejetto/hfs/main/langs/hfs-lang-zh.json)
-- [Русский](https://raw.githubusercontent.com/rejetto/hfs/main/langs/hfs-lang-ru.json)
-- [Italian](https://raw.githubusercontent.com/rejetto/hfs/main/langs/hfs-lang-it.json)
-- [Српски](https://raw.githubusercontent.com/rejetto/hfs/main/langs/hfs-lang-sr.json)
-- [Vietnamese (update soon)]
