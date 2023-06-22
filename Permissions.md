@@ -5,6 +5,8 @@ File permissions are set in Admin-panel > Shared files, by using the "Who can...
 The *masks* field is actually able to do anything, but the *who-can* fields are much easier to use, so you should try to use the latter whenever possible and recur to *masks* only when necessary.
 The *who-can* fields are quite easy to understand, trickier cases are the ones that require the use of *masks*.
 
+For the time being, the *masks* field is even harder to use because it's a single text where you have to respect [a syntax](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html). *Masks* is plural because in the same field you can specify one or several masks.
+
 # Examples
 
 ## Forbid zip files in a folder
