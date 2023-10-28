@@ -61,3 +61,11 @@ We are using underline to distinguish links that are in this example same color 
 The result will look like this
 
 <img width="571" alt="image" src="https://user-images.githubusercontent.com/1367199/224294076-758d7e9f-e52d-4c1b-a6a3-db4aa7c1d722.png">
+
+# Error pages
+
+Since version 0.49 you can customize HTTP error pages. You can enter text or HTML, and you'll have these special symbols:
+
+- $CODE: HTTP error code (e.g.: 404)
+- $MESSAGE: HTTP standard message, possibly translated (e.g.: Not found)
+- $ORIGINAL_MESSAGE: HTTP standard message without any translation
