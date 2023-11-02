@@ -14,4 +14,4 @@ Alternatively you can use a network syntax, supporting CIDR and ranges. The prev
 
 CIDR syntax and operators `!` and `|` available from version 0.45, ip-ranges from version 0.48.
 
-**Tip:** thanks to the negation operator `!` you can turn the blacklist into a whitelist. Example: by blacklisting `!192.168.0.*` you are actually whitelisting those addresses. If you have multiple addresses to whitelist, have them all on a single line, joined by `|`.
+**Tip:** thanks to the negation operator `!` you can turn the blacklist into a whitelist. Example: by blacklisting `!192.168.*|10.*|127.0.0.1|::1` you are actually whitelisting local addresses. If you have multiple addresses to whitelist, have them all on a single line, joined by `|`.
