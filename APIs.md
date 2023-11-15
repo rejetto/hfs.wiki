@@ -13,7 +13,7 @@ At the moment only a few are documented, but you can study others by looking int
 
 # Javascript
 
-While http requests are suitable for external software, you should consider also [writing a plugin](https://github.com/rejetto/hfs/blob/next/dev-plugins.md), or just writing some [server code](https://github.com/rejetto/hfs/discussions/332).
+While http requests are suitable for external software, you should consider also [writing a plugin](https://github.com/rejetto/hfs/blob/next/dev-plugins.md), or just writing some [server code](https://github.com/rejetto/hfs/wiki/Middlewares), to do run your code directly inside the server.
 
 # Files
 
