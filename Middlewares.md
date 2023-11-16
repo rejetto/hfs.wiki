@@ -8,13 +8,20 @@ A middleware has the form of a function that receives a Context object as a para
 
 ## Setting http header
 
-`exports.middleware = ctx => ctx.set('x-my-header', 'some value')`
+```js
+exports.middleware = ctx => ctx.set('x-my-header', 'some value')
+```
 
 ## Custom reply to some address
 
-```
+```js
 exports.middleware = ctx => {
   if (ctx.path === '/some/address')
     ctx.body = 'my content'
 }
+```
+
+## Allow only Chrome as browser
+```js
+exports.middleware = ctx => ctx.get('user-agent').includes('Chrome') || ctx.socket.destroy()
 ```
