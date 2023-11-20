@@ -17,6 +17,8 @@ When you are sure it's good, you can publish it. The easiest way is to [open an 
 and attach your file (you may need to zip it, first, or rename it to `.txt` because github is not allowing `.json`).
 We will include it in our folder.
 
+[Follow this thread](https://github.com/rejetto/hfs/discussions/402) to keep updated about new strings.
+
 # Suggestion
 
 Use [chatGPT](https://chat.openai.com/) or anything similar, and enter: `translate to vietnamese` (or whatever is your language) and then past the whole json.
