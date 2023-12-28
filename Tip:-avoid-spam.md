@@ -6,4 +6,6 @@ One easy way to avoid most of these requests, is enable "Accept requests only us
 
 <img width="450" alt="image" src="https://github.com/rejetto/hfs/assets/1367199/2e8fca3f-67cc-4448-8653-1add27a22a8b">
 
-This can be effective because the bots (normally) don't know your domain.
+This can be effective because the bots (normally) don't know your domain. It is even more effective if only a restricted group of people know your domain.
+
+Another way to get less unwanted traffic is to not use standard ports, but uncommon high ports, a random number between 20000 and 65000.
