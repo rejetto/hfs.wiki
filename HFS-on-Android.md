@@ -12,6 +12,7 @@ Now lets get the dependencies:
 You need to run this:
 arm64:
 `cp ./.npm/_npx/1d161b7f838b78f9/node_modules/fs-extended-attributes/build/Release/fs_extended_attributes.node ./.npm/_npx/1d161b7f838b78f9/node_modules/fs-x-attributes/prebuilds/android-arm64.node`
+
 arm:
 `cp ./.npm/_npx/1d161b7f838b78f9/node_modules/fs-extended-attributes/build/Release/fs_extended_attributes.node ./.npm/_npx/1d161b7f838b78f9/node_modules/fs-x-attributes/prebuilds/android-arm.node`
 
