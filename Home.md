@@ -1,3 +1,3 @@
-We just started, only a few topics are already covered.
+The index of pages is in the box next to this.
 
-Check the list of available pages on the box next to this.
+Feel free to contribute writing new content.
