@@ -7,9 +7,13 @@ Some settings support wildcards, like `*.jpg`
 * `!` at the beginning of a pattern will negate the match. Eg: `!*.jpg` will match any file that is NOT jpg.
 * `|` allow multiple values to be accepted (as an "or" expression). Eg: `*.jpg|*.png` will match both jpg and png
 
+Please refer to [specific documentation](https://github.com/micromatch/picomatch?tab=readme-ov-file#globbing-features) for a more comprehensive guide.
+
 # Network masks
 
 Network masks supports the syntax above, therefore you can use wildcards like this `192.168.0.*`. 
+If you want to exclude `192.168.0.5` from this, you can use this syntax `192.168.0.!(5)`.
+
 Alternatively you can use a network syntax, supporting CIDR and ranges. The previous example is the same as doing `192.168.0.1/24`, or also `192.168.0.1-192.168.0.255`.
 
 CIDR syntax and operators `!` and `|` available from version 0.45, ip-ranges from version 0.48.
