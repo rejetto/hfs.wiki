@@ -28,9 +28,19 @@ stable:
 beta:
 `npx hfs@beta --port 8080`
 
+to run it in the background:
+`pkg install tmux`
+`tmux new -s hfs`
+now run hfs as normal
+to exit do ctrl + b and quickly hit d
+to re-enter going forward `tmux a -t hfs`
+to stop hfs just type quit
+
+you dont need to removte the session but if you want to anyway then to remove the tmux session `tmux kill-session -t hfs`
+
 
 This should be it the website should now be accessible in lan.
-Keep in mind that android wont allow port numbers less than a 1000 without root access!
+Keep in mind that android wont allow port numbers less than a 1000 without root access! (do su in termux)
 If you have any issues contact me on discord: win_7  or post comment/issue on Github somewhere
 
 Contributors:
