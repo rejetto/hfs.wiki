@@ -35,8 +35,7 @@ now run hfs as normal
 to exit do ctrl + b and quickly hit d
 to re-enter going forward `tmux a -t hfs`
 to stop hfs just type quit
-
-you dont need to removte the session but if you want to anyway then to remove the tmux session `tmux kill-session -t hfs`
+you dont need to remove the session but if you want to anyway then `tmux kill-session -t hfs`
 
 
 This should be it the website should now be accessible in lan.
