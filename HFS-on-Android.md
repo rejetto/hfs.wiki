@@ -3,6 +3,7 @@ First download and install Termux:
 https://github.com/termux/termux-app/releases
 
 Alright now in Termux install the required packages:
+`pkg update`
 `pkg install busybox termux-services nodejs git python python3`
 
 Now lets get the dependencies:
@@ -37,6 +38,11 @@ to re-enter going forward `tmux a -t hfs`
 to stop hfs just type quit
 you dont need to remove the session but if you want to anyway then `tmux kill-session -t hfs`
 
+optionally to get ssh access to termux:
+`passwd`
+`pkg install openssh`
+`sshd -p 2222`
+`ssh root@PHONELOCALIP -p 2222`
 
 This should be it the website should now be accessible in lan.
 Keep in mind that android wont allow port numbers less than a 1000 without root access! (do su in termux)
