@@ -25,9 +25,11 @@ beta:
 You need to run this:
 arm64:
 `cp ./.npm/_npx/YOUNEEDTOFINDTHISFOLDERNAMEYOURSELFSORRY/node_modules/fs-extended-attributes/build/Release/fs_extended_attributes.node ./.npm/_npx/SAMEPATHASBEFOREHERE/node_modules/fs-x-attributes/prebuilds/android-arm64.node`
+may also be called "node_modules" in your home folder instead of "./.npm/_npx/randomstring/node_modules"
 
 arm:
 `cp ./.npm/_npx/YOUNEEDTOFINDTHISFOLDERNAMEYOURSELFSORRY/node_modules/fs-extended-attributes/build/Release/fs_extended_attributes.node ./.npm/_npx/SAMEPATHASBEFOREHERE/node_modules/fs-x-attributes/prebuilds/android-arm.node`
+may also be called "node_modules" in your home folder instead of "./.npm/_npx/randomstring/node_modules"
 
 to run it in the background:
 `pkg install tmux`
