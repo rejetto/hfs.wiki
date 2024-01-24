@@ -10,13 +10,6 @@ Now lets get the dependencies:
 `npm install fs-extended-attributes`
 `npm install fs-x-attributes`
 
-You need to run this:
-arm64:
-`cp ./.npm/_npx/1d161b7f838b78f9/node_modules/fs-extended-attributes/build/Release/fs_extended_attributes.node ./.npm/_npx/1d161b7f838b78f9/node_modules/fs-x-attributes/prebuilds/android-arm64.node`
-
-arm:
-`cp ./.npm/_npx/1d161b7f838b78f9/node_modules/fs-extended-attributes/build/Release/fs_extended_attributes.node ./.npm/_npx/1d161b7f838b78f9/node_modules/fs-x-attributes/prebuilds/android-arm.node`
-
 Install hfs:
 stable:
 `npx install hfs@latest`
@@ -28,6 +21,13 @@ stable:
 `npx hfs@latest --port 8080`
 beta:
 `npx hfs@beta --port 8080`
+
+You need to run this:
+arm64:
+`cp ./.npm/_npx/YOUNEEDTOFINDTHISFOLDERNAMEYOURSELFSORRY/node_modules/fs-extended-attributes/build/Release/fs_extended_attributes.node ./.npm/_npx/1d161b7f838b78f9/node_modules/fs-x-attributes/prebuilds/android-arm64.node`
+
+arm:
+`cp ./.npm/_npx/YOUNEEDTOFINDTHISFOLDERNAMEYOURSELFSORRY/node_modules/fs-extended-attributes/build/Release/fs_extended_attributes.node ./.npm/_npx/1d161b7f838b78f9/node_modules/fs-x-attributes/prebuilds/android-arm.node`
 
 to run it in the background:
 `pkg install tmux`
