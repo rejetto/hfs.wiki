@@ -3,6 +3,7 @@ Feel free to contribute writing new content.
 # Basics
 - [Virtual file system](https://github.com/rejetto/hfs/wiki/Virtual-file-system)
 - [Accounts](https://github.com/rejetto/hfs/wiki/Accounts)
+- [Permissions](https://github.com/rejetto/hfs/wiki/Permissions)
 - [Upload](https://github.com/rejetto/hfs/wiki/Upload)
 - [Updates](https://github.com/rejetto/hfs/wiki/Updates)
 - [File show](https://github.com/rejetto/hfs/wiki/File-show)
