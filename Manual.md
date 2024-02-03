@@ -6,7 +6,6 @@ Feel free to contribute writing new content.
 - [Permissions](https://github.com/rejetto/hfs/wiki/Permissions)
 - [Upload](https://github.com/rejetto/hfs/wiki/Upload)
 - [Updates](https://github.com/rejetto/hfs/wiki/Updates)
-- [File show](https://github.com/rejetto/hfs/wiki/File-show)
 - [HTTPS](https://github.com/rejetto/hfs/wiki/HTTPS)
 - [Tip: avoid spam](https://github.com/rejetto/hfs/wiki/Tip:-avoid-spam)
 - [Wildcards](https://github.com/rejetto/hfs/wiki/Wildcards)
