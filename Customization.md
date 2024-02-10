@@ -5,7 +5,7 @@ Too much power = too much responsibilities.
 Customization capabilities are work-in-progress. Feel free to suggest things.
 
 Current capabilities are mostly based on style rules.
-You can freely add style by going to `Admin-panel > Custom HTML`, select an adequate section like `top`, and adding a <style> tag, with anything in it.
+You can freely add style by going to `Admin-panel > Custom HTML`, select an adequate section like `top of html body`, and adding a <style> tag, with anything in it.
 Example:
 ```html
 <style>
@@ -30,6 +30,13 @@ To include images you have few options
 
 ## Examples
 
+### Set a wider list
+```html
+<style>
+.list-wrapper { max-width: 100em; }
+</style>
+```
+
 ### Adding text or image to login dialog
 
 You can add any text ("My test" in the example) and get something like this (screenshot taken with dark theme)
@@ -49,7 +56,7 @@ You probably want to host your image in HFS itself, adding it in the Virtual Fil
 
 ### Blue background
 
-in "top" add this
+in "top of html body" add this
 ```html
 <style>
 :root { --bg: #258; --text: #fff; }
