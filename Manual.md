@@ -9,6 +9,7 @@ Feel free to contribute writing new content.
 - [HTTPS](https://github.com/rejetto/hfs/wiki/HTTPS)
 - [Tip: avoid spam](https://github.com/rejetto/hfs/wiki/Tip:-avoid-spam)
 - [Wildcards](https://github.com/rejetto/hfs/wiki/Wildcards)
+- [Logs](https://github.com/rejetto/hfs/wiki/Logs)
 
 # Customization
 - [Customize look](https://github.com/rejetto/hfs/wiki/Customization)
