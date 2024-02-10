@@ -31,6 +31,9 @@ To include images you have few options
 ## Examples
 
 ### Set a wider list
+<img width="1919" alt="image" src="https://github.com/rejetto/hfs/assets/1367199/567c1cfa-d16b-4764-aa3e-70fc488f05c8">
+
+Add this text to section "top of html body" or "html head"
 ```html
 <style>
 .list-wrapper { max-width: 100em; }
