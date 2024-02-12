@@ -1,4 +1,4 @@
-We keep logs in Apache's Common Log format. To it we add an extra multiple-purpose field, in the form of a JSON that is encoded twice.
+We keep logs in Apache's Common Log format. To it we add an extra multiple-purpose field, a dictionary/object serialized as JSON, and then surrounded with double-quotes to comply with log's format (you need to JSON.parse twice to decode it). 
 
 ## Rotation
 
