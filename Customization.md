@@ -100,7 +100,7 @@ HFS.onEvent('entry', ({ entry }) => {
 </script>
 ```
 
-### Append MD content from a special file entering a folder
+### Append MarkDown content from a special file entering a folder
 
 This example will read content from files named "readme.md" and will add it after the list (rendered).
 Add this to section "After list":
