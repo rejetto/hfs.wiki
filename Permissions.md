@@ -1,4 +1,4 @@
-File permissions are set in Admin-panel > Shared files, by using the "Who can..." fields, or the ["Masks" field](../Masks-field).
+File permissions are set in Admin-panel > Shared files, by using the "Who can..." fields, or the ["Masks" field](./Masks-field).
 
 # Examples
 
