@@ -71,3 +71,31 @@ We are using underline to distinguish links that are in this example same color 
 The result will look like this
 
 <img width="571" alt="image" src="https://user-images.githubusercontent.com/1367199/224294076-758d7e9f-e52d-4c1b-a6a3-db4aa7c1d722.png">
+
+### Append HTML content from a special file entering a folder
+
+This example will read content from files named "readme.html" and will add it after the list.
+Add this to section "After list":
+
+```html
+<div id='inject-readme'></div>
+
+<style>
+ul.dir { flex: unset }
+</style>
+
+<script>
+let lastPath = ''
+HFS.onEvent('entry', ({ entry }) => {
+    let el = document.getElementById('inject-readme')
+    let {pathname} = location
+    if (pathname !== lastPath) { // reset
+        lastPath = pathname
+        el.innerHTML = ''
+    }
+    if (entry.n === 'readme.html') // load
+        fetch(entry.n).then(x => x.text()).then(x => 
+            el.innerHTML = x)
+})
+</script>
+```
