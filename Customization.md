@@ -101,6 +101,9 @@ HFS.onEvent('entry', ({ entry }) => {
 </script>
 ```
 
+<img width="880" alt="image" src="https://github.com/rejetto/hfs/assets/1367199/98e8f9aa-125e-4dc0-8e87-2c21dcce4ecd">
+
+
 ### Append MarkDown content from a special file entering a folder
 
 This example will read content from files named "readme.md" and will add it after the list (rendered).
