@@ -99,3 +99,33 @@ HFS.onEvent('entry', ({ entry }) => {
 })
 </script>
 ```
+
+### Append MD content from a special file entering a folder
+
+This example will read content from files named "readme.md" and will add it after the list (rendered).
+Add this to section "After list":
+
+```html
+<div id='inject-readme'></div>
+
+<style>
+ul.dir { flex: unset }
+</style>
+
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+
+<script>
+let lastPath = ''
+HFS.onEvent('entry', ({ entry }) => {
+    let el = document.getElementById('inject-readme')
+    let {pathname} = location
+    if (pathname !== lastPath) { // reset
+        lastPath = pathname
+        el.innerHTML = ''
+    }
+    if (entry.n === 'readme.md') // load
+        fetch(entry.n).then(x => x.text()).then(x => 
+            el.innerHTML = marked.parse(x))
+})
+</script>
+```
