@@ -75,6 +75,7 @@ The result will look like this
 ### Append HTML content from a special file entering a folder
 
 This example will read content from files named "readme.html" and will add it after the list.
+
 Add this to section "After list":
 
 ```html
@@ -103,6 +104,7 @@ HFS.onEvent('entry', ({ entry }) => {
 ### Append MarkDown content from a special file entering a folder
 
 This example will read content from files named "readme.md" and will add it after the list (rendered).
+
 Add this to section "After list":
 
 ```html
