@@ -37,7 +37,9 @@ If you need to make some changes to the existing translation, your options are o
   - you add some javascript to modify the language, by (making a plugin or) adding a tag to Admin-panel > Custom HTML > Section "After header"
     ```js
     <script>
+    // "it" in the next line is for "italian", you need to change it to your language code
     HFS._.merge(HFS.lang, { it: { translate: {
-      
+      Username: "Ciao",
+      Password: "Bye",
     } } })
     </script>
