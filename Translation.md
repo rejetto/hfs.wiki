@@ -25,3 +25,19 @@ Use [chatGPT](https://chat.openai.com/) or anything similar, and enter: `transla
 You will get a better starting point, save a lot of time, avoid confusion with the {n} syntax.
 
 If you cannot access chatGPT or a similar tool, ask on the forum and we'll do it for you. Just specify the target language.
+
+# Customization
+
+If you need to make some changes to the existing translation, your options are options are
+- option A: make your own translation
+  - [download the current translation](https://github.com/rejetto/hfs/tree/main/src/langs),
+  - modify the entries you want,
+  - upload it on Admin-panel > Language > Add
+- option B:
+  - you add some javascript to modify the language, by (making a plugin or) adding a tag to Admin-panel > Custom HTML > Section "After header"
+    ```js
+    <script>
+    HFS._.merge(HFS.lang, { it: { translate: {
+      
+    } } })
+    </script>
