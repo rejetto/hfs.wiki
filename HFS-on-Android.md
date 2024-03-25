@@ -1,4 +1,3 @@
-# HFS on Android <br>
 First download and install Termux: <br>
 https://github.com/termux/termux-app/releases <br><br>
 
