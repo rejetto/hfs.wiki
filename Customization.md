@@ -136,3 +136,21 @@ window.addEventListener('load', () => {
 })
 </script>
 ```
+
+### Add a "Copy link" to file menu
+
+Add this to section "HTML Head"
+
+```html
+<script>
+addEventListener('DOMContentLoaded', () =>
+    HFS.onEvent('fileMenu', ({ entry }) => ({
+      label: "Copy link",
+      async onClick() { 
+        await navigator.clipboard.writeText(location + entry.n)
+        HFS.dialogLib.alertDialog("Link copied")
+      }
+    }))
+)
+</script>
+```
