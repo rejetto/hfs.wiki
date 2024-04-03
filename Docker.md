@@ -1,7 +1,7 @@
 ## Step 1
 You can run HFS in Docker: `docker run -p 8000:80 -it --rm node:alpine npx -y hfs@latest`
 
-Consider replace @latest with @beta if you are bold enough.
+Consider replacing @latest with @beta if you are bold enough.
 
 Now you should be able to point your browser at `http://localhost:8000/`.
 
