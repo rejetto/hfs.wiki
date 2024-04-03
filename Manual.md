@@ -25,4 +25,5 @@ Feel free to contribute writing new content.
 - [Reverse proxy](https://github.com/rejetto/hfs/wiki/Reverse-proxy)
 - [Translation](https://github.com/rejetto/hfs/wiki/Translation)
 - [Using a domain](https://github.com/rejetto/hfs/wiki/Using-a-domain)
+- [Docker](Docker)
 - [HFS on Android](https://github.com/rejetto/hfs/wiki/HFS-on-Android)
