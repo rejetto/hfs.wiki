@@ -8,6 +8,7 @@ Now you should be able to point your browser at `http://localhost:8000/`.
 ## Step 2
 
 Now you won't be able to access Admin-panel without an account, so go to the docker container terminal, where you should see something like this
+
 <img width="269" alt="image" src="https://github.com/rejetto/hfs/assets/1367199/edeb9a2c-dac4-4b8c-b480-dd911d05be19">
 
 and enter command `create-admin YOUR_PASSWORD`
