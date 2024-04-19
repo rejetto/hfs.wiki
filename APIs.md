@@ -2,7 +2,7 @@ You can interact with HFS in some ways:
 
 # HTTP
 
-You can [invoke REST APIs](https://app.swaggerhub.com/apis-docs/rejetto/HFS/).
+You can [invoke REST APIs](https://hfs-3.apidog.io).
 
 Authentication by default is not necessary if requests are done using *localhost* (can be disabled). Otherwise you can replicate the login process (cookie based), or use http basic authentication. Avoid using clear passwords without https.
   
