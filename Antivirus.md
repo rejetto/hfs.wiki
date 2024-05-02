@@ -3,7 +3,7 @@ Some antiviruses flag HFS as a threat, even though I know for sure the files are
 
 This probably happens because HFS executables are not signed (a long and expensive procedure), and because they change frequently (especially if you updates beta versions).
 
-I've also heard that HFS (version 2 at least) has been used as a tool in some malicious activities, but as any tool it can be used for good or evil. Unaware if it was installed by the user or an attacker, some antiviruses decided to just report or even delete it.
+I've heard that HFS (version 2 at least) has been used as a tool in some malicious activities but, as any tool, it can be used for good or evil. Unaware if it was installed by the user or an attacker, some antiviruses decide to just report or even delete it.
 
 # Solution
 
