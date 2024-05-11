@@ -15,7 +15,7 @@ All POST requests to `/~/api` must include an extra header `x-hfs-anti-csrf: 1`,
 
 # Javascript
 
-While http requests are suitable for external software, you should consider also [writing a plugin](https://github.com/rejetto/hfs/blob/next/dev-plugins.md), or just writing some [server code](https://github.com/rejetto/hfs/wiki/Middlewares), to do run your code directly inside the server.
+While http requests are suitable for external software, you should consider also [writing a plugin](https://github.com/rejetto/hfs/blob/main/dev-plugins.md), or just writing some [server code](https://github.com/rejetto/hfs/wiki/Middlewares), to do run your code directly inside the server.
 
 # Files
 
