@@ -16,6 +16,6 @@ location /files/ {
 ```
 
 This is enough, but you may want to configure generated links accordingly:
-- go to Admin-panel > Shared files > Home > Link
-- click the change button (right side of the field)
+- go to Admin-panel > Internet > Address
+- click the Change button
 - enter the final URL of your proxy including the location
