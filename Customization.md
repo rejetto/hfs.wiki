@@ -122,16 +122,19 @@ ul.dir { flex: unset }
 <script>
 window.addEventListener('load', () => {
     let lastPath = ''
-    HFS.onEvent('entry', ({ entry }) => {
-        let el = document.getElementById('inject-readme')
-        let {pathname} = location
-        if (pathname !== lastPath) { // reset
-            lastPath = pathname
+    HFS.watchState('uri', (uri) => {
+        if(uri !== lastPath) {
+            let el = document.getElementById('inject-readme')
+            lastPath = uri
             el.innerHTML = ''
         }
-        if (entry.n === 'readme.md') // load
-            fetch(entry.n).then(x => x.text()).then(x => 
+    })
+    HFS.onEvent('entry', ({ entry }) => {
+        let el = document.getElementById('inject-readme')
+        if (entry.n.toLowerCase() === 'readme.md' && entry.uri.startsWith(location.pathname)) { // load
+            fetch(entry.uri).then(x => x.text()).then(x => 
                 el.innerHTML = marked.parse(x))
+        }
     })
 })
 </script>
