@@ -21,3 +21,8 @@ This is enough, but you may want to configure generated links accordingly:
 - go to Admin-panel > Internet > Address
 - click the Change button
 - enter the final URL of your proxy including the location
+
+# Force HTTPS
+
+If you want to have http-to-https redirection with a reverse-proxy, you cannot use the "Force HTTPS" feature of HFS, as this would redirect to the internal HTTPS port.
+You should configure your proxy to do the job, instead. [Try googling](https://www.google.com/search?q=setup+nginx+to+redirect+http+to+https).
