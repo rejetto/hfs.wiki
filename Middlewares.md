@@ -25,3 +25,31 @@ exports.middleware = ctx => {
 ```js
 exports.middleware = ctx => ctx.get('user-agent').includes('Chrome') || ctx.socket.destroy()
 ```
+
+## Calculate MD5 on uploads
+
+(from version 0.53.0)
+Sending back MD5 with a header
+
+```js
+exports.init = api => {
+    const { createHash } = api.require('crypto')
+    const { Transform } = api.require('stream')
+    return {
+        unload: api.events.on('uploadStart', obj => {
+            const hasher = createHash('md5')
+            const was = obj.writeStream
+            obj.writeStream = new Transform({
+                transform(chunk, encoding, cb) {
+                    hasher.update(chunk)
+                    was.write(chunk, encoding, cb)
+                },
+                flush(cb) {
+                    obj.ctx.set({ 'X-MD5': hasher.digest('hex') })
+                    cb()
+                },
+            })            
+        })
+    }
+}
+```
