@@ -31,7 +31,10 @@ exports.middleware = ctx => ctx.get('user-agent').includes('Chrome') || ctx.sock
 ## Calculate MD5 on uploads
 
 (from version 0.53.0)
-Sending back MD5 with a header
+
+Sending back MD5 with a header, by processing incoming stream.
+
+While technically this is not a middleware, it still acts similarly to one.
 
 ```js
 exports.init = api => {
