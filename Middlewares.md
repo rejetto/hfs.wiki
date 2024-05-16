@@ -35,7 +35,7 @@ Sending back MD5 with a header
 exports.init = api => {
     const { createHash } = api.require('crypto')
     const { Transform } = api.require('stream')
-    return {
+    return { // at exit time, unload will ensure the event uploadStart is unsubscribed
         unload: api.events.on('uploadStart', obj => {
             const hasher = createHash('md5')
             const was = obj.writeStream
