@@ -32,7 +32,33 @@ exports.middleware = ctx => ctx.get('user-agent').includes('Chrome') || ctx.sock
 
 (from version 0.53.0)
 
-Sending back MD5 with a header, by processing incoming stream.
+Sending back MD5 with a header.
+
+### Method 1: calculate by reading file after it has been written
+
+```js
+exports.init = api => {
+    const { createHash } = api.require('crypto')
+    const { createReadStream } = api.require('fs')
+    return {
+        middleware: ctx => () => {
+            let f = ctx.state.uploadDestinationPath
+            if (!f) return
+            const hasher = createHash('md5')
+            f = createReadStream(f)
+            f.on('data', x => hasher.update(x))
+            return new Promise(res => {
+                f.once('end', () => {
+                    ctx.set({ 'X-MD5': hasher.digest('hex') })
+                    res()
+                })
+            })
+        }
+    }
+}
+```
+
+### Method 2: processing incoming stream
 
 While technically this is not a middleware, it still acts similarly to one.
 
@@ -44,6 +70,7 @@ exports.init = api => {
         unload: api.events.on('uploadStart', obj => {
             const hasher = createHash('md5')
             const original = obj.writeStream
+            // replace the stream with ours. We'll both calculate md5 and pass data to the original stream
             obj.writeStream = new Transform({
                 transform(chunk, encoding, cb) {
                     hasher.update(chunk)
