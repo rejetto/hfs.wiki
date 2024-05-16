@@ -38,11 +38,11 @@ exports.init = api => {
     return { // at exit time, unload will ensure the event uploadStart is unsubscribed
         unload: api.events.on('uploadStart', obj => {
             const hasher = createHash('md5')
-            const was = obj.writeStream
+            const original = obj.writeStream
             obj.writeStream = new Transform({
                 transform(chunk, encoding, cb) {
                     hasher.update(chunk)
-                    was.write(chunk, encoding, cb)
+                    original.write(chunk, encoding, cb)
                 },
                 flush(cb) {
                     obj.ctx.set({ 'X-MD5': hasher.digest('hex') })
