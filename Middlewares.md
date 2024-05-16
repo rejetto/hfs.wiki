@@ -41,7 +41,8 @@ exports.init = api => {
     const { createHash } = api.require('crypto')
     const { createReadStream } = api.require('fs')
     return {
-        middleware: ctx => () => { // return a function to operate at the end of the request, when upload is completed
+        // double arrow = return a function = operate at the end of the request, when upload is completed
+        middleware: ctx => () => { 
             let f = ctx.state.uploadDestinationPath
             if (!f) return
             const hasher = createHash('md5')
