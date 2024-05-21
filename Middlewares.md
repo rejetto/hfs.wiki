@@ -32,7 +32,7 @@ exports.middleware = ctx => ctx.get('user-agent').includes('Chrome') || ctx.sock
 
 (from version 0.53.0)
 
-Sending back MD5 with a header.
+Sending back MD5 with in HTTP header `X-MD5`.
 
 ### Method 1: calculate by reading file after it has been written
 
