@@ -48,11 +48,11 @@ exports.init = api => {
             const hasher = createHash('md5')
             f = createReadStream(f)
             f.on('data', x => hasher.update(x))
-            return new Promise(res => {
+            return new Promise((resolve, reject) => {
                 f.once('end', () => {
                     ctx.set({ 'X-MD5': hasher.digest('hex') })
-                    res()
-                })
+                    resolve()
+                }).on('error', reject)
             })
         }
     }
