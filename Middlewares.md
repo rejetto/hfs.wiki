@@ -50,7 +50,7 @@ exports.init = api => {
             f.on('data', x => hasher.update(x))
             return new Promise((resolve, reject) => {
                 f.once('end', () => {
-                    ctx.set({ 'X-MD5': hasher.digest('hex') })
+                    ctx.set({ 'Content-Digest': `md5=:${hasher.digest('hex')}:` })
                     resolve()
                 }).on('error', reject)
             })
@@ -78,7 +78,7 @@ exports.init = api => {
                     original.write(chunk, encoding, cb)
                 },
                 flush(cb) {
-                    obj.ctx.set({ 'X-MD5': hasher.digest('hex') })
+                    obj.ctx.set({ 'Content-Digest': `md5=:${hasher.digest('hex')}:` })
                     cb()
                 },
             })            
