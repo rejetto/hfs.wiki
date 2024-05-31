@@ -12,3 +12,9 @@ If you want your folders to not be accessible unless you give access to a specif
 - set "Who can list" to "any account"
   - otherwise you cannot even enter the home page
   - because of any-account, you will automatically get the login dialog. If you don't want that, you can set "anyone" instead.
+
+## Make folder where anyone can upload but not see uploaded files
+- set "see" permission to "anyone" (or "inherited")
+  - under it, click "Set different permission for folder content", and set the new field to "no one"
+- set "download" permission to "no one"
+- set "upload" permission to "anyone"
