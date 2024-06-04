@@ -1,5 +1,15 @@
 File permissions are set in Admin-panel > Shared files, by using the "Who can..." fields, or the ["Masks" field](Masks-field).
 
+# Difference between SEE and LIST permissions
+
+When you enter a folder, you are first checked if you can LIST at all. If you do, we check what exactly you can SEE, file by file, and include in the list only what you have permission to see.
+
+Example 1: if you enter a folder and you don't have LIST permission, you will be said so. You are not receiving an empty list, but an error message.
+
+Example 2: if you enter a folder and you don't have SEE permission, you will see an empty list and have the illusion there's nothing there. 
+
+NB: In both examples above, if you have a direct link to files in the folder, you can still use the link to download them.
+
 # Examples
 
 ## Make folders not accessible by default
