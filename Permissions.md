@@ -2,7 +2,7 @@ File permissions are set in Admin-panel > Shared files, by using the "Who can...
 
 # Difference between SEE and LIST permissions
 
-When you enter a folder, you are first checked if you can LIST at all. If you do, we check what exactly you can SEE, file by file, and include in the list only what you have permission to see.
+When you enter a folder, you are first checked if you can LIST at all. If you don't, operation is aborted; if you do, we start listing, and include in the list only what you have permission to SEE.
 
 Example 1: if you enter a folder and you don't have LIST permission, you will be said so. You are not receiving an empty list, but an error message.
 
