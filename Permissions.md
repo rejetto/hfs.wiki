@@ -10,6 +10,10 @@ Example 2: if you enter a folder and you don't have SEE permission, you will see
 
 NB: In both examples above, if you have a direct link to files in the folder, you can still use the link to download them.
 
+# Additional notes
+
+- Folders that are served as web-pages (index.html), don't allow listing.
+
 # Examples
 
 ## Make folders not accessible by default
