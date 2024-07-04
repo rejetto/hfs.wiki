@@ -9,6 +9,9 @@ Some settings support wildcards, like `*.jpg`
 
 Please refer to [specific documentation](https://github.com/micromatch/picomatch?tab=readme-ov-file#globbing-features) for a more comprehensive guide.
 
+## Escaping
+If you need some special character literally, like `(`, you can preceed it with a `\`, like this: `\(`
+
 # Searching for files
 
 When using the search button in the frontend, some extra rules apply:
