@@ -9,6 +9,17 @@ Some settings support wildcards, like `*.jpg`
 
 Please refer to [specific documentation](https://github.com/micromatch/picomatch?tab=readme-ov-file#globbing-features) for a more comprehensive guide.
 
+# Searching for files
+
+When using the search button in the frontend, some extra rules apply:
+- if your text includes `*`, then the pattern is applied as it is
+  - Eg: if you search `*.jpg`, then .jpg must be at the end of the name
+  - Eg: if you search `a*`, you'll find all items starting with letter `A` (we are case-insensitive) 
+- if your text doesn't include `*`, then it can be anywhere
+  - Eg: if you search `.jpg`, .jpg is valid even if present in the middle of the name
+  - this happens because `*` is automatically added at the start and end of your text
+    - if `|` is used, then `*` is added at start+end of each part
+
 # Network masks
 
 Network masks supports the syntax above, therefore you can use wildcards like this `192.168.0.*`. 
