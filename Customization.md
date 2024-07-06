@@ -17,6 +17,16 @@ We have currently no documentation on classes and IDs, so please inspect the DOM
 
 Please note we are using some css variables like `--bg` `--text` `--button-bg` that can make your work much easier. Have a look at [blue background example](#blue-background).
 
+## Dev-tools
+
+There's a way to generate the style code by using some a tool that most browsers have, often called developer-tools.
+
+The following example is based on Chrome, and it shows how I can make the backdrop of the login-dialog red.
+
+This is not the only possible way to operate, but one of the easier ones.
+
+https://github.com/rejetto/hfs/assets/1367199/afd87628-6462-4310-91bc-b63d407f517f
+
 ## Images
 
 To include images you have few options
