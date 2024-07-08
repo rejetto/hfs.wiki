@@ -25,7 +25,8 @@ The following example is based on Chrome, and it shows how I can make the backdr
 
 This is not the only possible way to operate, but one of the easier ones.
 
-https://github.com/rejetto/hfs/assets/1367199/afd87628-6462-4310-91bc-b63d407f517f
+https://github.com/rejetto/hfs/assets/1367199/a9c15d72-a840-423b-ade2-59afa596a464
+
 
 ## Images
 
