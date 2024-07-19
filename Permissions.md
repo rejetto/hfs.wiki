@@ -1,10 +1,10 @@
 File permissions are set in Admin-panel > Shared files, by using the "Who can..." fields, or the ["Masks" field](Masks-field).
 
-# Difference between SEE and LIST permissions
+# Difference between SEE and ACCESS LIST permissions
 
 When you enter a folder, you are first checked if you can LIST at all. If you don't, operation is aborted; if you do, we start listing, and include in the list only what you have permission to SEE.
 
-Example 1: if you enter a folder and you don't have LIST permission, you will be said so. You are not receiving an empty list, but an error message.
+Example 1: if you enter a folder and you don't have ACCESS LIST permission, you will be said so. You are not receiving an empty list, but an error message.
 
 Example 2: if you enter a folder and you don't have SEE permission, you will see an empty list and have the illusion there's nothing there. 
 
@@ -23,7 +23,7 @@ If you want your folders to not be accessible unless you give access to a specif
   - permissions are inherited, so setting something on the home can affect all the rest
 - set "Who can download" to "none"
   - prevent access
-- set "Who can list" to "any account"
+- set "Who can access list" to "any account"
   - otherwise you cannot even enter the home page
   - because of any-account, you will automatically get the login dialog. If you don't want that, you can set "anyone" instead.
 
