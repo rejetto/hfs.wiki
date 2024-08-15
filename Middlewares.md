@@ -6,7 +6,7 @@ Language is JavaScript, executed by Node.js. More details in the [plugins docume
 
 A middleware has the form of a function that receives a Context object as a parameter. [The context object](https://github.com/koajs/koa/blob/master/docs/api/context.md) contains all information about the http request and the http response.
 
-# Basic examples
+# Examples
 
 ## Setting http header
 
@@ -26,6 +26,21 @@ exports.middleware = ctx => {
 ## Allow only Chrome as browser
 ```js
 exports.middleware = ctx => ctx.get('user-agent').includes('Chrome') || ctx.socket.destroy()
+```
+
+## Ban Facebook spiders 
+```js
+exports.init = api => {
+  const { block } = api.require('./block')
+  return {
+    middleware(ctx) {
+      if (ctx.get('user-agent').includes('Facebook')) {
+         block.set(x => [...x, { ip: ctx.ip, comment: 'facebook' }])
+         ctx.socket.destroy()
+      }
+    }
+  }
+}
 ```
 
 ## Calculate MD5 on uploads
