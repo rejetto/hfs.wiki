@@ -37,3 +37,35 @@ WantedBy=multi-user.target
 ```
 
 6. run `sudo systemctl daemon-reload && sudo systemctl enable hfs && sudo systemctl start hfs && sudo systemctl status hfs`
+
+
+# On Linux with Node.js 
+1. [install node.js](https://nodejs.org)
+2. create a file `/etc/systemd/system/hfs.service` with this content
+  ```
+  [Unit]
+  Description=HFS
+  After=network.target
+  
+  [Service]
+  Type=simple
+  Restart=always
+  ExecStart=/usr/bin/npx -y hfs@latest
+  
+  [Install]
+  WantedBy=multi-user.target
+  ```
+3. run `sudo systemctl daemon-reload && sudo systemctl enable hfs && sudo systemctl start hfs && sudo systemctl status hfs`
+
+NB: update will be attempted at each restart
+
+# On Windows with node.js
+
+1. [install node.js](https://nodejs.org)
+2. run `npm -g i hfs`
+3. run `npx qckwinsvc2 install name="HFS" description="HFS" path="%APPDATA%\npm\node_modules\hfs\src\index.js" args="--cwd %HOMEPATH%\.hfs" now`
+  
+To update 
+- run `npx qckwinsvc2 uninstall name="HFS"`
+- run `npm -g update hfs`
+- run `npx qckwinsvc2 install name="HFS" description="HFS" path="%APPDATA%\npm\node_modules\hfs\src\index.js" args="--cwd %HOMEPATH%\.hfs" now`
