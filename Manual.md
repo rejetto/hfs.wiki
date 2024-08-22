@@ -26,4 +26,5 @@ Feel free to contribute writing new content.
 - [Translation](Translation)
 - [Using a domain](Using-a-domain)
 - [Docker](Docker)
+- [Service installation](Service-installation)
 - [HFS on Android](HFS-on-Android)
