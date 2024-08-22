@@ -1,3 +1,5 @@
+# HFS binary on Linux using a non‐privileged user
+
 The process is quite straight-forward and it works on Ubuntu 24.04 LTS:
 
 1. Create a new non-privileged user for hfs and create a directory to use as hfs' cwd: 
