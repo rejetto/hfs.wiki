@@ -159,3 +159,15 @@ Add this to section "Before header"
     }))
 </script>
 ```
+
+### Consider click on the whole row as if the file/folder entry was clicked
+
+Add this to section "Html Head"
+```html
+<script>
+document.addEventListener('click', ({ target: t }) => {
+  if (t.tagName === 'LI' && t.closest('ul.dir'))
+      t.querySelector('a')?.click()
+})
+</script>
+```
