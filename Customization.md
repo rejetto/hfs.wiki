@@ -92,10 +92,6 @@ Add this to section "After list":
 ```html
 <div id='inject-readme'></div>
 
-<style>
-ul.dir { flex: unset }
-</style>
-
 <script>
 let lastPath = ''
 HFS.onEvent('entry', ({ entry }) => {
