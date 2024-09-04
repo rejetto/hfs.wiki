@@ -1,4 +1,10 @@
-HFS can work behind a reverse proxy. Configuration depends on what software you use, but this is an example using nginx
+HFS can work behind a reverse proxy. 
+
+First, be sure you correctly configured this in Admin-panel/Options
+
+<img width="326" alt="image" src="https://github.com/user-attachments/assets/b9695607-2d09-4b1a-952d-86a22c9f3840">
+
+Then you need to configure your proxy. Configuration depends on what software you use, but this is an example using nginx
 exposing HFS under the path `/files/` instead of just `/`. Adjust it to suit your needs. 
 
 ```
