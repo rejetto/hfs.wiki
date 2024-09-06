@@ -110,3 +110,9 @@ document.addEventListener('click', ({ target: t }) => {
 })
 </script>
 ```
+
+### Hide paging bar at the bottom
+Add this to section "Style"
+```css
+#paging { display: none }
+```
