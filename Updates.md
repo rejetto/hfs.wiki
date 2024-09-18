@@ -8,7 +8,7 @@ If you run HFS by running its executable file (not as a service, and not with no
 
 - Method A: on Admin-panel/Home, click "check for updates", and if some version is available, then you can click "install"
 
-- Method A: on Admin-panel/Home, right-click "check for updates", and then you can provide a URL to the update (an http link to a zip file)
+- Method B: on Admin-panel/Home, right-click "check for updates", and then you can provide a URL to the update (an http link to a zip file)
 
 - Method C: replace the executable file (but first you have to quit HFS)
 
