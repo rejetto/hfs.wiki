@@ -6,7 +6,7 @@ If you run HFS with `npx hfs`, just launch it as `npx hfs@latest`.
 
 If you run HFS by running its executable file (not as a service, and not with node/npx), choose *one* the following alternatives:
 
-- Method A: on Admin-panel/Home, click "check for updates", and if some version is available, then you can click "install"
+- Method A: on Admin-panel/Home, click "check for updates", and if a newer version is available, then you can just click "install"
 
 - Method B: on Admin-panel/Home, right-click "check for updates", and then you can provide a URL to the update (an http link to a zip file)
 
