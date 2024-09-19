@@ -32,3 +32,11 @@ This is enough, but you may want to configure generated links accordingly:
 
 If you want to have http-to-https redirection with a reverse-proxy, you cannot use the "Force HTTPS" feature of HFS, as this would redirect to the internal HTTPS port.
 You should configure your proxy to do the job, instead. [Try googling](https://www.google.com/search?q=setup+nginx+to+redirect+http+to+https).
+
+# Cloudflare
+
+Cloudflare, when used as proxy, has a [limit on upload size](https://community.cloudflare.com/t/max-upload-size/630925).
+To avoid this problem, configure HFS to send uploads in chunks. Find the option in *Admin-panel > Options > Uploads*.
+
+<img width="166" alt="image" src="https://github.com/user-attachments/assets/010fc722-f68e-4a17-ae07-242feb310b60">
+We advice setting it to 100 MB. This option is only available since HFS 0.54.0-alpha2
