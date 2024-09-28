@@ -2,6 +2,8 @@ File permissions are set in Admin-panel > Shared files, by using the "Who can...
 
 Permissions you set for a folder (also home folder) are inherited by files and folders in it. If you don't want this, click the "Set different permission for folder content".
 
+Permissions system is quite powerful and not always intuitive. If you can't get what you want by configuring permissions, you can [ask for help](https://github.com/rejetto/hfs/discussions/categories/q-a).
+
 # Difference between SEE and ACCESS LIST permissions
 
 When you enter a folder, you are first checked if you can LIST at all. If you don't, operation is aborted; if you do, we start listing, and include in the list only what you have permission to SEE.
@@ -15,6 +17,7 @@ NB: In both examples above, if you have a direct link to files in the folder, yo
 # Additional notes
 
 - Folders that are served as web-pages (index.html), don't allow listing.
+- Some complex use cases may be achieved only by using [Masks](./Masks)  
 
 # Examples
 
