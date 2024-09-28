@@ -2,7 +2,7 @@ File permissions are set in Admin-panel > Shared files, by using the "Who can...
 
 Permissions you set for a folder (also home folder) are inherited by files and folders in it. If you don't want this, click the "Set different permission for folder content".
 
-Permissions system is quite powerful and not always intuitive. If you can't get what you want by configuring permissions, you can [ask for help](https://github.com/rejetto/hfs/discussions/categories/q-a).
+Permissions system is quite powerful and not always intuitive. If you can't get what you want by configuring permissions, you can [ask for help](https://github.com/rejetto/hfs/discussions/categories/q-a). Some complex use cases may be achieved only by using ["Masks" field](Masks-field).  
 
 # Difference between SEE and ACCESS LIST permissions
 
@@ -13,10 +13,6 @@ Example 1: if you enter a folder and you don't have ACCESS LIST permission, you 
 Example 2: if you enter a folder and you don't have SEE permission, you will see an empty list and have the illusion there's nothing there. 
 
 NB: In both examples above, if you have a direct link to files in the folder, you can still use the link to download them.
-
-# Additional notes
-
-- Some complex use cases may be achieved only by using ["Masks" field](Masks-field).  
 
 # Examples
 
