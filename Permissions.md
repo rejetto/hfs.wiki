@@ -1,4 +1,4 @@
-File permissions are set in Admin-panel > Shared files, by using the "Who can..." fields, or the ["Masks" field](Masks-field).
+File permissions are set in Admin-panel > Shared files, by using the "Who can..." fields.
 
 Permissions you set for a folder (also home folder) are inherited by files and folders in it. If you don't want this, click the "Set different permission for folder content".
 
@@ -17,7 +17,7 @@ NB: In both examples above, if you have a direct link to files in the folder, yo
 # Additional notes
 
 - Folders that are served as web-pages (index.html), don't allow listing.
-- Some complex use cases may be achieved only by using [Masks](./Masks)  
+- Some complex use cases may be achieved only by using ["Masks" field](Masks-field).  
 
 # Examples
 
