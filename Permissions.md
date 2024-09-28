@@ -16,7 +16,6 @@ NB: In both examples above, if you have a direct link to files in the folder, yo
 
 # Additional notes
 
-- Folders that are served as web-pages (index.html), don't allow listing.
 - Some complex use cases may be achieved only by using ["Masks" field](Masks-field).  
 
 # Examples
