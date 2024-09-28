@@ -1,5 +1,7 @@
 File permissions are set in Admin-panel > Shared files, by using the "Who can..." fields, or the ["Masks" field](Masks-field).
 
+Permissions you set for a folder (also home folder) are inherited by files and folders in it. If you don't want this, click the "Set different permission for folder content".
+
 # Difference between SEE and ACCESS LIST permissions
 
 When you enter a folder, you are first checked if you can LIST at all. If you don't, operation is aborted; if you do, we start listing, and include in the list only what you have permission to SEE.
