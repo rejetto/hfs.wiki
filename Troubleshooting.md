@@ -1,7 +1,7 @@
 # General
 
 ## I often get logged out and have to log in again
-It's likely that your IP is changing. By default, HFS invalidates your session when the IP change, to prevent some type of attacks. It's not a necessary thing and you can decide to disable it. There's no option in the Admin-panel for now, you'll have to edit your `config.yaml` and add this line 
+It's likely that your IP is changing. By default, HFS invalidates your session when the IP changes, to prevent some type of attacks. It's not a necessary thing and you can decide to disable it. There's no option in the Admin-panel for now, you'll have to edit your `config.yaml` and add this line 
 ```yaml
 allow_session_ip_change: true
 ``` 
