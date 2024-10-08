@@ -116,3 +116,15 @@ Add this to section "Style"
 ```css
 #paging { display: none }
 ```
+
+### Make "Get list" recursive
+Add this to section "Before header"
+```html
+<script>
+HFS.onEvent('fileMenu', ({ menu }) => {
+  for (let x of menu)
+    if (x.id === 'list')
+      x.href += '&depth=*'
+})
+</script>
+```
