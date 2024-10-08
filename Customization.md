@@ -123,7 +123,7 @@ Add this to section "Before header"
 <script>
 HFS.onEvent('fileMenu', ({ menu }) => {
   for (let x of menu)
-    if (x.id === 'list')
+    if (x?.id === 'list')
       x.href += '&depth=*'
 })
 </script>
