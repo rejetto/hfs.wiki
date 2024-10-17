@@ -1,5 +1,5 @@
 If your language is still not included, [download then english file](https://github.com/rejetto/hfs/blob/main/src/langs/hfs-lang-en.json?raw=true) as a starting point.
-Rename the file by changing the "en" part with [your language's 2-letter code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). 
+Rename the file by changing the "en" part with [your language's 2-letter code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). E.g.: `hfs-lang-de.json` for German, `hfs-lang-pt-br.json` for Brazilian Portuguese.
 
 Now you can translate in your language each line after the "translate" line, but just the parts after the `:`.
 
