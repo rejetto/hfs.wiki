@@ -85,9 +85,12 @@ The result will look like this
 
 ### Add a "Copy link" to file menu
 
+This works only on https (or localhost), not simple http.
+
 Add this to section "Before header"
 
 ```html
+<script src="https://wzrd.in/standalone/copy-to-clipboard@latest" async></script>
 <script>
     HFS.onEvent('fileMenu', ({ entry }) => ({
       label: "Copy link",
