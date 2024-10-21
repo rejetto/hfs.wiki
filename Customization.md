@@ -92,7 +92,7 @@ Add this to section "Before header"
     HFS.onEvent('fileMenu', ({ entry }) => ({
       label: "Copy link",
       async onClick() { 
-        copy(location + entry.uri)
+        copy(location.origin + entry.uri)
         HFS.dialogLib.alertDialog("Link copied")
       }
     }))
