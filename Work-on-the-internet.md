@@ -9,3 +9,7 @@ If it suggests to "fix it" for you, you can try that of course. What it does, is
 If you get a "Double NAT" under the Internet icon, then the modem configuration will probably not solve your problem, because there is an extra layer (after your modem) that you are not passing.
 
 HFS cannot help in such situation. Try [searching for a solution](https://www.google.com/search?q=web+server+cgnat).
+But basically your options are:
+- ask your internet provider to offer you the service you are missing
+- change internet provider, for another that provides you with an individual public IP address (doesn't need to be static, which is more expensive) 
+- find a service that doesn't require you to change internet provider. [Here's a list](https://alternativeto.net/software/ngrok/).
