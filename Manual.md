@@ -1,15 +1,19 @@
 Feel free to contribute writing new content.
 
 # Basics
-- [Virtual file system](Virtual-file-system)
-- [Accounts](Accounts)
-- [Permissions](Permissions)
-- [Upload](Upload)
-- [Updates](Updates)
-- [HTTPS](HTTPS)
-- [Tip: avoid spam](Tip:-avoid-spam)
-- [Wildcards](Wildcards)
-- [Logs](Logs)
+- [[Virtual file system]]
+- [[Accounts]]
+- [[Permissions]]
+- [[Upload]]
+- [[Updates]]
+- [[HTTPS]]
+- [[Avoid spam]]
+- [[Wildcards]]
+- [[Logs]]
+- [[Tiles]]
+- [[Work on the internet]]
+- [[FAQ]]
+- [[Troubleshooting]]
 
 # Customization
 - [Customize look](Customization)
@@ -28,3 +32,6 @@ Feel free to contribute writing new content.
 - [Docker](Docker)
 - [Service installation](Service-installation)
 - [HFS on Android](HFS-on-Android)
+- [[Get‐list]]
+- [[Antivirus]]
+- [[Security]]
