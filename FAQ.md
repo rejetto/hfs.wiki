@@ -8,3 +8,9 @@ Open is just the browser on the file, it's equivalent to you pasting the link in
 ### Q: Some video/audio files are not played, how to fix it?
 
 HFS is not responsible for playing, it just asks the browser to play the file. If it doesn't play, 99% is because the browser doesn't support it, and you cannot fix that. File extension is not the only variable, because inside an mp4 file (for example) you can have different codecs, and only some are supported. Check [Chrome's](https://www.chromium.org/audio-video/#codec-and-container-support) and [Firefox's](https://support.mozilla.org/en-US/kb/html5-audio-and-video-firefox#w_supported-formats) supported formats.
+
+### Q: I don't want my IP address to be visible. How can I hide it?
+
+Maybe you are used to services provided by some company, where you share data using *their* address. 
+With HFS there's no such company in between, you are the server, so people reach you by your address.
+<br>If you don't like the numeric IP address, you can get a domain, which is just an alias for your IP. Some are free, some aren't. HFS doesn't offer domains, you can google for it. After you get one, refer to [our guide to set it in HFS](https://github.com/rejetto/hfs/wiki/Using-a-domain).
