@@ -24,15 +24,12 @@ The above applies also to dynamic domains like the ones offered by No-ip.
 You can tell HFS to use your domain when displaying an address.
 
 1. Go to Admin-panel
-2. click Shared files
-3. click Home
-4. Click on the icon <img width="20" alt="image" src="https://github.com/rejetto/hfs/assets/1367199/ec7c9154-db5f-4b4a-8c5a-241e51101743">
+2. click Internet
+3. In the "Address" section, click "Change" 
+<img width="373" alt="image" src="https://github.com/user-attachments/assets/24f6fa9f-b82f-4f5b-bd51-378938e9911d">
 
-<img height="80" src="https://github.com/rejetto/hfs/assets/1367199/af5fb914-6b65-4d9f-87cc-857e2c8ae134)">
-
-5. Enter your domain in the field "Custom IP or domain"
-6. Close
-
-You will notice that on the screen something has changed: the link field now shows <img height="40" alt="image" src="https://github.com/rejetto/hfs/assets/1367199/61805e3d-5e04-41ef-a1b4-b0d7178a44b5">
+4. Enter your domain in the field "Custom IP or domain"
+5. Save
+5e3d-5e04-41ef-a1b4-b0d7178a44b5">
 
 If you are using a custom port, you need to enter it together with the domain, for example: `gnappo.ddns.net:8011`
