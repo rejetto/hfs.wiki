@@ -5,7 +5,7 @@ While this project focuses on ease of use, we care about security.
 - No default admin password
 
 Some actions you can take for improved security:
-- use https, better if using a proper certificate, even free with [Letsencrypt](https://letsencrypt.org/).
+- use https, better if using a proper certificate, even free with [Letsencrypt](https://letsencrypt.org/)
 - have a domain (ddns is ok too), configure it in "Internet" page, and enable "Accept requests only using domain"
 - install "antidos" plugin
 - ensure "antibrute" plugin is running
