@@ -10,3 +10,4 @@ Some actions you can take for improved security:
 - install "antidos" plugin
 - ensure "antibrute" plugin is running
 - disable "unprotected admin on localhost"
+- work within a VPN
