@@ -38,6 +38,36 @@ WantedBy=multi-user.target
 
 6. run `sudo systemctl daemon-reload && sudo systemctl enable hfs && sudo systemctl start hfs && sudo systemctl status hfs`
 
+# HFS binary on MacOS
+
+1. create a file /Library/LaunchDaemons/com.rejetto.hfs.plist
+with this content
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.rejetto.hfs</string>
+	<key>WorkingDirectory</key>
+	<string>/Users/USERNAME/.hfs</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/USERNAME/hfs/hfs</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+	<key>Disabled</key>
+	<false/>
+</dict>
+</plist>
+```
+here, you should replace USERNAME with yours, and we are assuming that hfs is installed in `/Users/USERNAME/hfs`
+
+2. `sudo launchctl enable system/com.rejetto.hfs.plist`
+3. `sudo launchctl load /Library/LaunchDaemons/com.rejetto.hfs.plist`
 
 # On Linux with Node.js 
 1. [install node.js](https://nodejs.org)
