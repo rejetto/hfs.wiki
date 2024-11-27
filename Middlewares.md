@@ -31,11 +31,10 @@ exports.middleware = ctx => ctx.get('user-agent').includes('Chrome') || ctx.sock
 ## Ban Facebook spiders 
 ```js
 exports.init = api => {
-  const { block } = api.require('./block')
   return {
     middleware(ctx) {
       if (ctx.get('user-agent').includes('Facebook')) {
-         block.set(x => [...x, { ip: ctx.ip, comment: 'facebook' }])
+         api.addBlock({ ip: ctx.ip, comment: 'facebook' })
          ctx.socket.destroy()
       }
     }
