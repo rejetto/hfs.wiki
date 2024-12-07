@@ -133,7 +133,7 @@ HFS.onEvent('fileMenu', ({ menu }) => {
 
 ### Execute another program at a regular interval
 Consider a file `myscript.bat` that I want to run once a week; enter this in the "Server code", in admin-panel/options:
-```
+```js
 exports.init = api => {
   const { exec } = api.require('child_process')
   const { repeat } = api.require('./misc')
