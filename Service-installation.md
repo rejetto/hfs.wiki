@@ -1,3 +1,17 @@
+# HFS binary on Windows
+
+1. download HFS and put it in a folder, for example `C:\hfs` 
+2. install [nssm](https://nssm.cc/)  
+3. at command line launch `nssm install hfs`
+   
+   <img width="275" alt="image" src="https://github.com/user-attachments/assets/f6d9f2cc-322c-4cde-bb65-e958dbc3583a" />
+
+4. set the "path" field to point at hfs.exe, for example `C:\hfs\hfs.exe`
+
+It's done, now HFS will automatically run at every start of your system, even before you log in.
+
+You can start/stop the "hfs" service from the dedicated Windows tool, that you can launch by pressing `Windows` key and typing `services`. 
+
 # HFS binary on Linux using a non‐privileged user
 
 The process is quite straight-forward and it works on Ubuntu 24.04 LTS:
