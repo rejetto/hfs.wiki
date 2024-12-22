@@ -7,7 +7,8 @@ Open is just the browser on the file, it's equivalent to you pasting the link in
 
 ### Q: Some video/audio files are not played, how to fix it?
 
-HFS is not responsible for playing, it just asks the browser to play the file. If it doesn't play, 99% is because the browser doesn't support it, and you cannot fix that. File extension is not the only variable, because inside an mp4 file (for example) you can have different codecs, and only some are supported. Check [Chrome's](https://www.chromium.org/audio-video/#codec-and-container-support) and [Firefox's](https://support.mozilla.org/en-US/kb/html5-audio-and-video-firefox#w_supported-formats) supported formats.
+HFS is not responsible for playing, it just asks the browser to play the file. If it doesn't play, 99% is because the browser doesn't support it, and you cannot fix that. File extension is NOT the only variable, because inside an mp4 file (for example) you can have different codecs, and only some are supported. Check [Chrome's](https://www.chromium.org/audio-video/#codec-and-container-support) and [Firefox's](https://support.mozilla.org/en-US/kb/html5-audio-and-video-firefox#w_supported-formats) supported formats.
+Starting with version 0.55, there's a plugin called "unsupported-videos" that can partially solve this problem, transcoding those videos in streaming (on the server).
 
 <a name="hide_ip"></a>
 ### Q: I don't want my IP address to be visible. How can I hide it?
