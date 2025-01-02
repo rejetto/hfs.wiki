@@ -16,8 +16,6 @@ You can start/stop the "hfs" service from the dedicated Windows tool, that you c
 
 You can start "Task scheduler" on Windows, and "create a basic task" for HFS. If you do, be sure to fill the "Start in" field, with the same folder of `hfs.exe`.
 
-While a task is easier to setup, it doesn't seem to offer recovery features like "restart on failure".   
-
 # HFS binary on Linux using a non‐privileged user
 
 The process is quite straight-forward and it works on Ubuntu 24.04 LTS:
