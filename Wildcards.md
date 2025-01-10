@@ -30,6 +30,6 @@ If you want to exclude `192.168.0.5` from this, you can use this syntax `192.168
 
 Alternatively you can use a network syntax, supporting CIDR and ranges. The previous example is the same as doing `192.168.0.1/24`, or also `192.168.0.1-192.168.0.255`.
 
-CIDR syntax and operators `!` and `|` available from version 0.45, ip-ranges from version 0.48.
+`localhost` will automatically be translated to `::1|127.0.0.1`.
 
 **Tip:** thanks to the negation operator `!` you can turn the blacklist into a whitelist. Example: by blacklisting `!192.168.*|10.*|127.0.0.1|::1` you are actually whitelisting local addresses. If you have multiple addresses to whitelist, have them all on a single line, joined by `|`.
