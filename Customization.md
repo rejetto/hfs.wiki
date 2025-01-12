@@ -42,7 +42,8 @@ To include images you have few options
 ### Icons
 
 If you want to customize icons for the files, you may want to give a look at [file-icons plugin](https://github.com/rejetto/file-icons).
-Starting with HFS 0.56, all icons used in the interface can be customized by creating a folder "icons" inside the current working directory (cwd), and putting image files whose name match one in [the list](https://github.com/rejetto/hfs/blob/main/frontend/src/sysIcons.ts).
+
+All icons used in the interface (starting with HFS 0.56) can be customized by creating a folder "icons" inside the current working directory (cwd), and putting image files whose name match one in [the list](https://github.com/rejetto/hfs/blob/main/frontend/src/sysIcons.ts).
 For example, put a file "login.png" into "icons" to customize the login icon.
 
 ## Examples
