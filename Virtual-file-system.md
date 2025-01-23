@@ -22,3 +22,7 @@ By default, no change is possible in the front-end, unless you give permissions 
 But if permissions are given, then the rule of thumb is that changes done in the front-end are done on disk. If you upload a file, that will be phisically placed in that folder, and a deleted folder is actually gone.
 
 Summing up, a huge difference between operations in the Admin panel and the front-end is that the first will change the VFS, while the latter changes the disk content.
+
+# Order
+
+The "order" field for an entry can be set if you want to force its position to the top or the bottom of the list. A positive number for the top, negative for the bottom. If you set "1" for an entry and "2" for another, the "2" will be the topmost.
