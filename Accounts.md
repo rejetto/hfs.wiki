@@ -8,7 +8,9 @@ You can include credentials in a link. Your options are:
 
 - use this form http://yourIpOrDomain/someFolder/?login=USERNAME:PASSWORD
 
-  Not standard, but a good alternative. Be sure you are using https because otherwise your password can be easily read by techies.
+  Not standard, but a good alternative. 
+
+Be sure you are using https because, in both cases, your password can be easily read by techies.
 
 ## Disabled accounts
 What happens when you disable an account?
