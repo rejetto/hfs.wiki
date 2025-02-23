@@ -18,3 +18,13 @@ What happens when you disable an account?
 - if a user is disabled, it cannot log in
 - if *all* the groups of a user are disabled, then it cannot log in (even if the user itself is not disabled)
 - a user won't inherit permissions from a group if this group is disabled
+
+# Groups
+
+Important facts:
+- an account can be member of multiple groups;
+- a group can be member of another group.
+
+## Trivia
+
+While the interface displays groups and users, HFS internally treats groups as accounts without passwords, making them unable to log-in; internally, there is no distinct group entity. This means that, technically, any account can belong to another, user or group. HFS only utilizes password authentication during login, and disregards it when managing memberships.
