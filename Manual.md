@@ -11,6 +11,7 @@ Feel free to contribute writing new content.
 - [[Wildcards]]
 - [[Logs]]
 - [[Tiles]]
+- [[Backup]]
 - [[Work on the internet]]
 - [[FAQ]]
 - [[Troubleshooting]]
@@ -23,13 +24,13 @@ Feel free to contribute writing new content.
 
 # Advanced
 - [Plugins](Plugins)
-- [Backup](Backup)
+- [Configuration files](https://github.com/rejetto/hfs/blob/main/config.md)
 - [Masks field](Masks-field)
 - [Proxy warning](Proxy-warning)
 - [Reverse proxy](Reverse-proxy)
-- [Translation](Translation)
+- [[Translation]]
 - [Using a domain](Using-a-domain)
-- [Docker](Docker)
+- [[Docker]]
 - [Service installation](Service-installation)
 - [HFS on Android](HFS-on-Android)
 - [[Get‐list]]
