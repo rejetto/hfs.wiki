@@ -1,3 +1,5 @@
+# [[Quick start]]
+
 # [Manual index](https://github.com/rejetto/hfs/wiki/Manual)
 
 # Videos
