@@ -1,6 +1,7 @@
 Feel free to contribute writing new content.
 
 # Basics
+- [[Quick start]]
 - [[Virtual file system]]
 - [[Accounts]]
 - [[Permissions]]
