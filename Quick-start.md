@@ -16,7 +16,7 @@
 
     If you are accessing inside a local network, you can use the address you see in the "Link" field (like in the previous screenshot).
 
-    If you are on the internet, click the "Internet" page, and click "Verify" to ensure you are ready. If something is wrong, you'll get some advice on how to act.
+    If you are on the internet, click the "Internet" page, and click "Verify" to ensure you are ready. If something is wrong, you'll receive some advice on how to act.
 
     <img width="500" alt="image" src="https://github.com/user-attachments/assets/569be786-6128-4b61-981f-aa334ec8ba94" />
 
