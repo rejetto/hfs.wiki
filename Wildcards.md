@@ -28,7 +28,7 @@ When using the search button in the frontend, some extra rules apply:
 Network masks supports the syntax above, therefore you can use wildcards like this `192.168.0.*`. 
 If you want to exclude `192.168.0.5` from this, you can use this syntax `192.168.0.!(5)`.
 
-Alternatively you can use a network syntax, supporting CIDR and ranges. The previous example is the same as doing `192.168.0.1/24`, or also `192.168.0.1-192.168.0.255`.
+Alternatively you can use a network syntax, supporting CIDR and ranges. The previous example is the same as doing `192.168.0.1/24`, or also `192.168.0.1-192.168.0.255`. You cannot use wildcards if you use this other syntax.
 
 `localhost` will automatically be translated to `::1|127.0.0.1`.
 
