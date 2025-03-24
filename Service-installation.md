@@ -67,22 +67,22 @@ with this content
 <dict>
     <key>Label</key>
     <string>com.rejetto.hfs</string>
-	<key>WorkingDirectory</key>
-	<string>/Users/USERNAME/.hfs</string>
-    <key>ProgramArguments</key>
-    <array>
-        <string>/Users/USERNAME/hfs/hfs</string>
-    </array>
+    <key>WorkingDirectory</key>
+    <string>/Users/YOUR_USER/.hfs</string>
+    <key>Program</key>
+    <string>/PATH_TO_HFS/hfs</string>
+    <key>UserName</key>
+    <string>YOUR_USER</string>
     <key>RunAtLoad</key>
     <true/>
     <key>KeepAlive</key>
     <true/>
-	<key>Disabled</key>
-	<false/>
+    <key>Disabled</key>
+    <false/>
 </dict>
 </plist>
 ```
-here, you should replace USERNAME with yours, and we are assuming that hfs is installed in `/Users/USERNAME/hfs`
+here, you should replace YOUR_USER and PATH_TO_HFS.
 
 2. `sudo launchctl enable system/com.rejetto.hfs.plist`
 3. `sudo launchctl load /Library/LaunchDaemons/com.rejetto.hfs.plist`
