@@ -64,7 +64,7 @@ If you want to customize icons for the files, you may want to give a look at [fi
 <img width="1919" alt="image" src="https://github.com/rejetto/hfs/assets/1367199/567c1cfa-d16b-4764-aa3e-70fc488f05c8">
 
 Add this text to section "style"
-```html
+```css
 .list-wrapper { max-width: 100em; }
 ```
 
@@ -88,7 +88,7 @@ You probably want to host your image in HFS itself, adding it in the Virtual Fil
 ### Blue background
 
 in "style" add this
-```style
+```css
 :root { --bg: #258; --text: #fff; }
 a { color: #fff; text-decoration: underline; }
 ```
@@ -102,7 +102,7 @@ The result will look like this
 
 Add this to section "script"
 
-```script
+```js
     HFS.onEvent('fileMenu', ({ entry }) => ({
       label: "Copy link",
       async onClick() { 
