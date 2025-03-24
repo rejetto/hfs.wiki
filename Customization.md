@@ -117,7 +117,7 @@ function copy(x) { const d = document; const ta = d.createElement("textarea"); t
 ### Consider click on the whole row as if the file/folder entry was clicked
 
 Add this to section "script"
-```html
+```js
 document.addEventListener('click', ({ target: t }) => {
   if (t.tagName === 'LI' && t.closest('ul.dir'))
       t.querySelector('a')?.click()
