@@ -1,16 +1,23 @@
 HFS 3 customization is very different and not compatible with things made for HFS 2.
-You can do less things, but it's because old system was very easy to break at each update.
+In principle, you can do less things, but it's because old system was very easy to break at each update.
 Too much power = too much responsibilities.
 
 Customization capabilities are work-in-progress. Feel free to suggest things.
 
-Current capabilities are mostly based on style rules.
-You can freely add style by going to `Admin-panel > Custom HTML`, select an adequate section like `top of html body`, and adding a <style> tag, with anything in it.
+The basic idea is that if you need to make a change, you should use style rules (CSS), or sometimes the translation of text. If you need to remove things, still do it with CSS. In some cases even additions can be obtained with CSS, but in most cases you'll want to type the HTML.
+
+## Adding HTML
+
+Go to `Admin-panel > Custom HTML`, and find the correct "section". For example, you select section "before login", and your HTML will be added inside the login dialog, on top.
+
+There's no documentation telling where the sections apply, yet, but hopefully, the names are clear enough.
+
+## Adding CSS
+
+Go to `Admin-panel > Custom HTML`, select section "style".
 Example:
 ```html
-<style>
 #root { background: red }
-</style>
 ```
 
 We have currently no documentation on classes and IDs, so please inspect the DOM with your browser to figure out the rules you need (right click > inspect).
@@ -26,7 +33,6 @@ The following example is based on Chrome, and it shows how I can make the backdr
 This is not the only possible way to operate, but one of the easier ones.
 
 https://github.com/rejetto/hfs/assets/1367199/a9c15d72-a840-423b-ade2-59afa596a464
-
 
 ## Images
 
