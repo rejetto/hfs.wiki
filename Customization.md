@@ -63,11 +63,9 @@ If you want to customize icons for the files, you may want to give a look at [fi
 ### Set a wider list
 <img width="1919" alt="image" src="https://github.com/rejetto/hfs/assets/1367199/567c1cfa-d16b-4764-aa3e-70fc488f05c8">
 
-Add this text to section "top of html body" or "html head"
+Add this text to section "style"
 ```html
-<style>
 .list-wrapper { max-width: 100em; }
-</style>
 ```
 
 ### Adding text or image to login dialog
@@ -89,12 +87,10 @@ You probably want to host your image in HFS itself, adding it in the Virtual Fil
 
 ### Blue background
 
-in "top of html body" add this
-```html
-<style>
+in "style" add this
+```style
 :root { --bg: #258; --text: #fff; }
 a { color: #fff; text-decoration: underline; }
-</style>
 ```
 
 We are using underline to distinguish links that are in this example same color as normal text.
@@ -104,10 +100,9 @@ The result will look like this
 
 ### Add a "Copy link" to file menu
 
-Add this to section "Before header"
+Add this to section "script"
 
-```html
-<script>
+```script
     HFS.onEvent('fileMenu', ({ entry }) => ({
       label: "Copy link",
       async onClick() { 
@@ -117,19 +112,16 @@ Add this to section "Before header"
     }))
 
 function copy(x) { const d = document; const ta = d.createElement("textarea"); ta.textContent = x; d.body.appendChild(ta); ta.select();  d.execCommand("copy"); d.body.removeChild(ta) }
-</script>
 ```
 
 ### Consider click on the whole row as if the file/folder entry was clicked
 
-Add this to section "Html Head"
+Add this to section "script"
 ```html
-<script>
 document.addEventListener('click', ({ target: t }) => {
   if (t.tagName === 'LI' && t.closest('ul.dir'))
       t.querySelector('a')?.click()
 })
-</script>
 ```
 
 ### Hide paging bar at the bottom
@@ -139,15 +131,13 @@ Add this to section "Style"
 ```
 
 ### Make "Get list" recursive
-Add this to section "Before header"
-```html
-<script>
+Add this to section "script"
+```js
 HFS.onEvent('fileMenu', ({ menu }) => {
   for (let x of menu)
     if (x?.id === 'list')
       x.href += '&depth=*'
 })
-</script>
 ```
 
 ### Execute another program at a regular interval
