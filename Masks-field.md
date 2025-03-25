@@ -13,7 +13,9 @@ myfile.txt:
   can_read: false
 ```
 
-Rules on top have priority over bottom rules. Inner rules have priority over parent's rules. A mask can carry any node property (even property "masks") plus a special property maskOnly (optional) to restrict the application of the mask to only files or folders, just by specifying exactly files or folders.
+Rules on top have priority over bottom rules. Inner rules have priority over parent's rules. A mask can carry any node property, even property "masks". 
+
+If the mask ends with `|files|`, then it will match only files and not folders. You can get the opposite effect with suffix `|folders|`. 
 
 # Examples
 
