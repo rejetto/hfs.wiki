@@ -15,6 +15,8 @@ myfile.txt:
 
 Rules on top have priority over bottom rules. Inner rules have priority over parent's rules. A mask can carry any node property, even property "masks". 
 
+# Only files or folders
+
 If the mask ends with `|files|`, then it will match only files and not folders. You can get the opposite effect with suffix `|folders|`. 
 
 # Examples
