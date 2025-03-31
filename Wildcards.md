@@ -32,4 +32,6 @@ Alternatively you can use a network syntax, supporting CIDR and ranges. The prev
 
 `localhost` will automatically be translated to `::1|127.0.0.1`.
 
+Do NOT use square brakets when specifying an IPv6.
+
 **Tip:** thanks to the negation operator `!` you can turn the blacklist into a whitelist. Example: by blacklisting `!192.168.*|10.*|127.0.0.1|::1` you are actually whitelisting local addresses. If you have multiple addresses to whitelist, have them all on a single line, joined by `|`.
