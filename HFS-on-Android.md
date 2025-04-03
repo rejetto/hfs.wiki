@@ -40,4 +40,4 @@ on another device:
 
 Now HFS should be serving the page on your phone's local IP Address by default on port 8080
 
-Android wont allow port numbers less than a 1000 without root access! (if you have root then run `su` or `sudo <command>` with `pkg install tsu -y`)
+Android wont allow port numbers less than a 1024 without root access! (if you have root then run `su` or `sudo <command>` with `pkg install tsu -y`)
