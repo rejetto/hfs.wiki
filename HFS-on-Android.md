@@ -7,10 +7,6 @@ Alright now in Termux install the required packages:
 
 `pkg install openssl nodejs -y`
 
-Install hfs:
-stable: `npx install hfs@latest`
-beta: `npx install hfs@beta`
-
 Run hfs:
 stable: `npx hfs@latest`
 beta: `npx hfs@beta`
