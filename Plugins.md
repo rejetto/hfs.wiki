@@ -2,7 +2,7 @@ You can use the Admin-panel to manage your plugins and install new ones.
 
 The plugins' "online directory" is GitHub. Each author is responsible for its own.
 
-When installed, a plug-in is just a folder inside "plugins" folder.
+When installed, a plug-in is just a folder inside "plugins" sub-folder of your HFS config folder. So, it is `$HOME/.hfs/plugins/some-plugin`.
 
 # Manual installation
 
