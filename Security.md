@@ -11,7 +11,7 @@ We are a small project and cannot match the same trust as Apache or the like. Ne
 Some actions you can take for improved security:
 - Keep the software updated; HFS by default will automatically notify you about new versions
 - Use [[HTTPS]], preferably with a proper certificate
-- Have a domain (ddns is also acceptable), configure it in "Internet" page, and enable "Accept requests only using domain"
+- Have a domain (dynamic-dns is also acceptable), configure it in "Internet" page, and enable "Accept requests only using domain"
 - Install "antidos" plugin
 - Ensure "antibrute" plugin is running
 - Disable "unprotected admin on localhost"
