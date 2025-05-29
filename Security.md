@@ -5,6 +5,7 @@ While HFS focuses on ease of use, we care about security:
 - Automated tests, including comprehensive library audits, run on every release
 - No default admin password
 - No known security problems
+- If a serious security problem is discovered, HFS will warn you
 
 We are a small project and cannot match the same trust as Apache or the like. Nevertheless, a few security researchers have dedicated some time, and we fixed all security problems that were reported.
 
