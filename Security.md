@@ -9,6 +9,7 @@ While HFS focuses on ease of use, we care about security:
 We are a small project and cannot match the same trust as Apache or the like. Nevertheless, a few security researchers have dedicated some time, and we fixed all security problems that were reported.
 
 Some actions you can take for improved security:
+- Keep the software updated; HFS by default will automatically notify you about new versions
 - Use [[HTTPS]], preferably with a proper certificate
 - Have a domain (ddns is also acceptable), configure it in "Internet" page, and enable "Accept requests only using domain"
 - Install "antidos" plugin
