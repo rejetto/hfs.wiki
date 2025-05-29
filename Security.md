@@ -16,5 +16,5 @@ Some actions you can take for improved security:
   - You can get a free domain using [dynamic-dns services](https://www.google.com/search?q=free+dynamic+dns)
 - Install "antidos" plugin
 - Ensure "antibrute" plugin is running
-- Disable "unprotected admin on localhost"
+- You may disable "unprotected admin on localhost"
 - Work within a VPN, when applicable
