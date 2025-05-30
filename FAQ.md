@@ -1,5 +1,13 @@
 # Frequently Asked Questions
 
+### Q: How to force people to login?
+
+- Go to Admin-panel / shared files
+- the "home" folder is automatically selected
+- click "who can access list"
+- select "any account"
+- click "save"
+
 ### Q: What is the difference between Open and Show?
 
 Open is just the browser on the file, it's equivalent to you pasting the link in the browser.
