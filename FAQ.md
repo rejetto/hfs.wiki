@@ -4,8 +4,10 @@
 
 - Go to Admin-panel / shared files
 - the "home" folder is automatically selected
-- click "who can access list"
+- click "who can download"
 - select "any account"
+- click "who can access list"
+- select "as can download"
 - click "save"
 
 ### Q: What is the difference between Open and Show?
