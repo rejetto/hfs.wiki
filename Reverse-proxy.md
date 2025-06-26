@@ -9,17 +9,18 @@ exposing HFS under the path `/files/` instead of just `/`. Adjust it to suit you
 
 ```
 location /files/ {
-  proxy_http_version 1.1;
-  keepalive_timeout 30;
-  proxy_buffering off;
-  proxy_redirect off;
+  proxy_http_version   1.1;
+  keepalive_timeout    30;
+  proxy_read_timeout   1h;  # allow long SSE connections (default is 1 minute)
+  proxy_buffering      off;
+  proxy_redirect       off;
   proxy_max_temp_file_size 0;
   proxy_set_header        X-forwarded-for $proxy_add_x_forwarded_for;  # forward IP address
   proxy_set_header        X-forwarded-host "example.com"; # this is not always necessary, but host is used by some features like "roots"
   proxy_set_header        X-Forwarded-Proto $scheme; 
   proxy_set_header        X-forwarded-prefix "/files"; # the location without final slash
   client_max_body_size    0;  # disable max size for uploads
-  proxy_pass      http://127.0.0.1:80/;
+  proxy_pass              http://127.0.0.1:80/;
 }
 ```
 
