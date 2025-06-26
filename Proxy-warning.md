@@ -25,3 +25,7 @@ If instead of the above, you get this message
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/c351fc1a-a2b8-49c3-861c-54cd1a94d754" />
 
 you are basically in an equivalent situation: be sure the number of proxies is correct, because otherwise HFS doesn't know the real IP of your visitors, with consequences described above.
+
+# How to configure your proxy
+
+Be sure to check our page dedicated to [[reverse proxy]] configuration.
