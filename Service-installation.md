@@ -1,3 +1,7 @@
+# Updates
+
+Automatic updates are not available for services. This mean that you will have to stop the service, and manually update. In case you set up your service as `npx -y hfs@latest`, you'll just have to restart the service.
+
 # HFS binary on Windows
 
 1. download HFS and put it in a folder, for example `C:\hfs` 
@@ -107,7 +111,7 @@ here, you should replace YOUR_USER and PATH_TO_HFS.
 
 NB: update will be attempted at each restart
 
-# On Windows with node.js
+# On Windows with Node.js
 
 1. [install node.js](https://nodejs.org)
 2. run `npm -g i hfs`
