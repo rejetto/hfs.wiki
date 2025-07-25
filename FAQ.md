@@ -10,6 +10,10 @@
 - select "as can download"
 - click "save"
 
+### Q: Can it run on Linux ARM ?
+
+Yes, first install https://nodejs.org/ and then run `npx hfs@latest`
+
 ### Q: What is the difference between Open and Show?
 
 Open is just the browser on the file, it's equivalent to you pasting the link in the browser.
