@@ -140,6 +140,22 @@ HFS.onEvent('fileMenu', ({ menu }) => {
 })
 ```
 
+### Clicking the icon/thumbnail will 'show' instead of menu/open
+```js
+HFS.onEvent('entryIcon', ({ def, entry }, { output }) => {
+    const otherPlugin = output.find(Boolean)
+    if (otherPlugin)
+        output.length = 0 // remove other
+    return HFS.h('span', { 
+        onClick(e) {
+            if (!HFS.fileShow(entry)) return
+            e.stopPropagation()
+            e.preventDefault()
+        } 
+    }, otherPlugin || def)
+})
+```
+
 ### Execute another program at a regular interval
 Consider a file `myscript.bat` that I want to run once a week; enter this in the "Server code", in admin-panel/options:
 ```js
