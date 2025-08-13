@@ -1,5 +1,5 @@
 # Problem
-Some antiviruses flag HFS as a threat, even though I know for sure the files are legitimate and good. This happens mostly on Windows, where such software tends to be a bit on the scaremonger edge. This is limited to executable files, the kind of distribution most people prefer, but [it's not the only one](https://github.com/rejetto/hfs?tab=readme-ov-file#other-systems).
+Some antiviruses flag HFS as a threat, even though I know for sure the files are legitimate and good. This happens mostly on Windows, where such software tends to be a bit on the scaremonger edge. This is limited to executable files, the kind of distribution most people prefer, but [there is an alternative](https://github.com/rejetto/hfs?tab=readme-ov-file#other-systems).
 
 This probably happens for multiple reasons
 - HFS executables are not signed (a long and expensive procedure),
