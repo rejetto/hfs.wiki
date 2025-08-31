@@ -113,7 +113,7 @@ exports.init = api => {
   return {
     middleware(ctx) { // on every request
       return async () => { // act after the request has been worked by hfs, and we have ctx.body 
-        if (!ctx.path.endsWith('.txt')) return // if it's not right extension, then quit
+        if (!ctx.body || !ctx.path.endsWith('.txt')) return // if it's not right extension, then quit
         const content = await consumers.text(ctx.body) // convert body from a stream to a string
         ctx.body = content.replaceAll('NAME', 'John') // make replacements
       }
