@@ -30,3 +30,7 @@ Starting with version 0.55, there's a plugin called "unsupported-videos" that ca
 Maybe you are used to services provided by some company, where you share data using *their* address. 
 With HFS there's no such company in between, you are the server, so people reach you by your address.
 <br>If you don't like the numeric IP address, you can get a domain, which is just an alias for your IP. Some are free, some aren't. HFS doesn't offer domains, you can google for it. After you get one, refer to [our guide to set it in HFS](https://github.com/rejetto/hfs/wiki/Using-a-domain).
+
+### Q: I want a link that will download the file, not display it.
+
+From the file list, access the file-menu (by default is just a click on the file name), then right-click on "Download", and click "Copy link".
