@@ -16,8 +16,8 @@ Yes, first install https://nodejs.org/ and then run `npx hfs@latest`
 
 ### Q: What is the difference between Open and Show?
 
-Open is just the browser on the file, it's equivalent to you pasting the link in the browser.
-<br>Show is a web interface that opens the file but also adds a few features, like playing files in sequence, shuffle, and more.
+*Show* is a web interface offered by HFS to display/play the file content, but also adds a few features, like playing files in sequence, shuffle, and more.
+<br>*Open*, instead, gives the file to the browser, it's equivalent to you pasting the link in the browser. Sometimes the file is displayed/played, and sometimes it is downloaded. It's called "open" because the browser will open the file if the format is supported, but otherwise it will download it. At current stage, there's no reliable way for HFS to know in advance if the browser will download or not the file.
 
 ### Q: Some video/audio files are not played, how to fix it?
 
