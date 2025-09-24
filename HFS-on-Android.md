@@ -37,6 +37,9 @@ Optional: ssh access to termux:
 on another device:
 `ssh root@PHONELOCALIP -p 2222`
 
+Make sure to enable all files access special privilege to the Termux app! otherwise it will not have access to your files.
+
+To add files from your internal storage use the path /storage/emulated/0 - sdcard path will vary so you must find that yourself.
 
 Now HFS should be serving the page on your phone's local IP Address by default on port 8080
 
