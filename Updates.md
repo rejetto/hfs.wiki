@@ -20,6 +20,4 @@ If you run HFS by its executable file (not as a service, and not with node/npx),
 
 - Method D: from the HFS console (not from the browser) enter command `update` 
 
-- Method E: put the update zip file as `hfs-update.zip` in the HFS working directory, then you can use method A or C. This method is particularly useful if your HFS has no access to internet.
-
-- Method F: plugin "updater". This plugin is designed to automatically install a zip when it is found in the HFS folder. I'm not sure this is still working.
+- Method E: put the update zip file as `hfs-update.zip` in the HFS working directory, then you can use method D, or if you go to Admin-panel/Home you'll find a button labeled "Update from local file"
