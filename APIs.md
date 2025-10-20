@@ -1,4 +1,4 @@
-You can interact with HFS in some ways:
+You can interact with HFS in a few ways:
 
 # HTTP
 
