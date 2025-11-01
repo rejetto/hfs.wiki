@@ -1,12 +1,14 @@
+Uploads are disabled by default. Enable uploads setting permission.
+
 # Basics
 
 To allow uploads you need a folder that is actually on your disk, where the files will be stored.
 
 Instructions
 1. go to Admin-panel > Shared files
-2. add a folder
-2. be sure it is bound to a folder on disk (the field is called *Load content from disk*)
-3. click on "Who can upload", and decide the policy you desire
+2. add a folder, or choose an existing one
+2. be sure it is bound to a folder on disk (the field is called *Disk source*)
+3. click on "Who can upload", and decide who must be allowed to upload
 
 Done! From now on, users with permission (decided by you on step 3) will see a button "upload" when they access such folder
 
@@ -14,7 +16,7 @@ Done! From now on, users with permission (decided by you on step 3) will see a b
 
 It is possible to upload a file without using HFS' web interface.
 
-At command line you can use `curl -T FILE URL/`, where FILE is the path of the file you want to upload, and URL is the destination folder in HFS. It also works in this other way `curl -F upload=@FILE URL/`.
+At command line you can use `curl -T FILE URL/`, where FILE is the path of the file you want to upload, and URL is the destination folder in HFS. It also works in this other way `curl -F upload=@FILE URL/`. You can pass credentials with parameter `-u`.
 
 # API
 
