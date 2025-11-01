@@ -1,4 +1,4 @@
-Uploads are disabled by default. Enable uploads setting permission.
+Uploads are disabled by default. Enable uploads by setting permissions.
 
 # Basics
 
