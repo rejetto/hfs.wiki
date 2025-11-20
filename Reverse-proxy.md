@@ -1,4 +1,4 @@
-HFS can work behind a reverse proxy. 
+HFS can work *behind* a reverse proxy.
 
 First, be sure you correctly configured this in Admin-panel/Options
 
@@ -41,3 +41,7 @@ To avoid this problem, configure HFS to send uploads in chunks. Find the option 
 
 <img width="166" alt="image" src="https://github.com/user-attachments/assets/010fc722-f68e-4a17-ae07-242feb310b60">
 We advice setting it to 100 MB. This option is only available since HFS 0.54.0-alpha2
+
+# Make HFS be the proxy
+
+All the above was about HFS using a proxy. HFS is not a proxy by itself, but can become one by installing "reverse-proxy" plugin.
