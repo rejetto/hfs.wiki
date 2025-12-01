@@ -10,11 +10,11 @@ Under the hood, installing a plugin just means copying its folder inside `plugin
 
 If the name of the folder ends with `-disabled`, HFS will just ignore it.
 
-## Online directory
+## Online directory (GitHub)
 
 This is where HFS finds plugins online: https://github.com/search?q=topic%3Ahfs-plugin&type=repositories
 
-If you decide to download and install manually from there, the only thing you have to copy is the "dist" folder, but remember to rename it with the name of the plugin itself, otherwise HFS will present any plugin as "dist".
+If you decide to download and install manually from there, the only thing you have to copy is the "dist" folder, but remember to rename it with the name of the plugin itself, because that's the name HFS will use to present it.
 
 # For authors
 
