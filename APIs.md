@@ -4,7 +4,7 @@ You can interact with HFS in a few ways:
 
 You can [invoke REST APIs](https://hfs-3.apidog.io).
 
-Authentication by default is not necessary if requests are done using *localhost* (can be disabled). Otherwise you can replicate the login process (cookie based), or use http basic authentication. Avoid using clear passwords without https.
+Authentication is not necessary by default when requests originate from *localhost* (this can be disabled). Otherwise you can replicate the login process (cookie based) or use HTTP basic authentication. Avoid using clear passwords without HTTPS.
   
 Since our interfaces are web-based, there's an API for almost anything. 
 At the moment only a few are documented, but you can study others by looking into browser's dev-tools:
@@ -15,7 +15,7 @@ All POST requests to `/~/api` must include an extra header `x-hfs-anti-csrf: 1`,
 
 # Javascript
 
-While http requests are suitable for external software, you should consider also [writing a plugin](https://github.com/rejetto/hfs/blob/main/dev-plugins.md), or just writing some [server code](https://github.com/rejetto/hfs/wiki/Middlewares), to do run your code directly inside the server.
+While HTTP requests are suitable for external software, you should also consider [writing a plugin](https://github.com/rejetto/hfs/blob/main/dev-plugins.md) or writing some [server code](https://github.com/rejetto/hfs/wiki/Middlewares) to run your code directly inside the server.
 
 # Files
 

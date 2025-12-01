@@ -1,7 +1,7 @@
-All data that you need to backup is one folder. Just copy its content somewhere, and restore it to have the same configuration back.
+All data that you need to back up is in one folder. Just copy its contents somewhere and restore them to recover the same configuration.
 
 ## Where is this folder
 
-If you are running `hfs.exe`, then the folder is the same of this file.
+If you are running `hfs.exe`, then the folder is the same as the one that contains this file.
 
-Other type of distributions create a `.hfs` folder in your user home, that is `$HOME/.hfs`.
+Other types of distributions create a `.hfs` folder in your user home, i.e., `$HOME/.hfs`.

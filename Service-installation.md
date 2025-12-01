@@ -1,6 +1,6 @@
 # Updates
 
-Automatic updates are not available for services. This mean that you will have to stop the service, and manually update. In case you set up your service as `npx -y hfs@latest`, you'll just have to restart the service.
+Automatic updates are not available for services. This means that you will have to stop the service and update it manually. If you set up your service as `npx -y hfs@latest`, you only need to restart the service.
 
 # HFS binary on Windows
 
@@ -12,9 +12,9 @@ Automatic updates are not available for services. This mean that you will have t
 
 4. set the "path" field to point at hfs.exe, for example `C:\hfs\hfs.exe`
 
-It's done, now HFS will automatically run at every start of your system, even before you log in.
+Once configured, HFS will start automatically at every system boot, even before you log in.
 
-You can start/stop the "hfs" service from the dedicated Windows tool, that you can launch by pressing `Windows` key and typing `services`. 
+You can start or stop the "hfs" service from the Services tool, which you can launch by pressing the `Windows` key and typing `services`.
 
 ## Alternative on Windows: Task scheduler
 
@@ -109,7 +109,7 @@ here, you should replace YOUR_USER and PATH_TO_HFS.
   ```
 3. run `sudo systemctl daemon-reload && sudo systemctl enable hfs && sudo systemctl start hfs && sudo systemctl status hfs`
 
-NB: update will be attempted at each restart
+Note: the update will be attempted at each restart
 
 # On Windows with Node.js
 

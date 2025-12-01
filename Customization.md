@@ -1,26 +1,26 @@
 HFS 3 customization is very different and not compatible with things made for HFS 2.
-In principle, you can do less things, but it's because old system was very easy to break at each update.
-Too much power = too much responsibilities.
+In principle, you can do fewer things because the old system was very easy to break at each update.
+Too much power = too much responsibility.
 
-Customization capabilities are work-in-progress. Feel free to suggest things.
+Customization capabilities are work in progress. Feel free to suggest ideas.
 
 The basic idea is that if you need to make a change, you should use style rules (CSS), or sometimes the translation of text. If you need to remove things, still do it with CSS. In some cases even additions can be obtained with CSS, but in most cases you'll want to type the HTML.
 
 ## Adding HTML
 
-Go to `Admin-panel > Custom HTML`, and find the correct "section". For example, you select section "before login", and your HTML will be added inside the login dialog, on top.
-There's a "script" section dedicated to Javascript.
+Go to `Admin-panel > Custom HTML` and find the correct section. For example, select the "before login" section and your HTML will be added inside the login dialog, on top.
+There's a "script" section dedicated to JavaScript.
 
-There's no documentation telling where the sections apply, yet, but hopefully, the names are clear enough.
+There's no documentation yet on where the sections apply, but hopefully, the names are clear enough.
 
-All sections are saved to a file `custom.html` that you can edit with any text editor. The syntax (borrowed from HFS2) consists in each section starting with a line like this
+All sections are saved to a file `custom.html` that you can edit with any text editor. The syntax (borrowed from HFS2) consists of each section starting with a line like this
 > [sectionName]
 
 so that the whole file is divided in different sections.
 
 ## Adding CSS
 
-Go to `Admin-panel > Custom HTML`, select section "style".
+Go to `Admin-panel > Custom HTML` and select the "style" section.
 Example:
 ```html
 #root { background: red }
@@ -28,11 +28,11 @@ Example:
 
 We have currently no documentation on classes and IDs, so please inspect the DOM with your browser to figure out the rules you need (right click > inspect).
 
-Please note we are using some css variables like `--bg` `--text` `--button-bg` that can make your work much easier. Have a look at [blue background example](#blue-background).
+Please note we are using some CSS variables like `--bg`, `--text`, and `--button-bg` that can make your work much easier. Have a look at the [blue background example](#blue-background).
 
 ## Dev-tools
 
-There's a way to generate the style code by using some a tool that most browsers have, often called developer-tools.
+There's a way to generate the style code by using a tool that most browsers have, often called developer tools.
 
 The following example is based on Chrome, and it shows how I can make the backdrop of the login-dialog red.
 
@@ -42,12 +42,12 @@ https://github.com/rejetto/hfs/assets/1367199/a9c15d72-a840-423b-ade2-59afa596a4
 
 ## Images
 
-To include images you have few options
+To include images you have a few options:
 - with a hidden folder:
   - put your image files in a folder, like "images"
   - share it in the VFS
   - remove visibility (Who can see: none)
-  - now you can refer to these files in your html/style, because they are accessible like `/images/logo.png`
+  - now you can refer to these files in your HTML/style because they are accessible like `/images/logo.png`
 - [embed small files in style](https://css-tricks.com/data-uris/)
 - use emoji
 
@@ -56,14 +56,14 @@ To include images you have few options
 All icons used in the interface (starting with HFS 0.56) can be customized by creating a folder "icons" inside the current working directory (cwd), and putting image files whose name match one in [this list](https://github.com/rejetto/hfs/blob/main/frontend/src/sysIcons.ts).
 For example, put a file "login.png" into "icons" to customize the login icon.
 
-If you want to customize icons for the files, you may want to give a look at [file-icons plugin](https://github.com/rejetto/file-icons).
+If you want to customize icons for the files, you may want to take a look at the [file-icons plugin](https://github.com/rejetto/file-icons).
 
 ## Examples
 
 ### Set a wider list
 <img width="1919" alt="image" src="https://github.com/rejetto/hfs/assets/1367199/567c1cfa-d16b-4764-aa3e-70fc488f05c8">
 
-Add this text to section "style"
+Add this CSS to the "style" section
 ```css
 .list-wrapper { max-width: 100em; }
 ```
@@ -74,7 +74,7 @@ You can add any text ("My test" in the example) and get something like this (scr
 
 <img width="263" alt="image" src="https://user-images.githubusercontent.com/1367199/223429370-d08e9ada-cf7c-472b-b5fe-93c62e46a024.png">
 
-Just add the text in custom-html, section "before login". But since it's HTML, you can get almost anything, like an image, with some basic code
+Add the text in custom HTML, section "before login". But since it's HTML, you can create almost anything, like an image, with some basic code
 ```html
 <img src='http://rejetto.com/pics/rejetto.com.gif'>
 ```
@@ -83,11 +83,11 @@ Just add the text in custom-html, section "before login". But since it's HTML, y
 
 In the example we are using a file hosted on another server.
 
-You probably want to host your image in HFS itself, adding it in the Virtual File System, possibly hidden (removing the "can see" permission), so the address becomes something like `url(/my-hidden-folder/my-logo.png)`
+You probably want to host your image in HFS itself by adding it to the Virtual File System, possibly hidden (removing the "can see" permission), so the address becomes something like `url(/my-hidden-folder/my-logo.png)`
 
 ### Blue background
 
-in "style" add this
+In "style" add this
 ```css
 :root { --bg: #258; --text: #fff; }
 a { color: #fff; text-decoration: underline; }

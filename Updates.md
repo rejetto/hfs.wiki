@@ -10,7 +10,7 @@ If you run HFS as a service
 
 - if your service is using the executable file, first stop the service, unzip the update (replacing existing files), then start the service again
 
-If you run HFS by its executable file (not as a service, and not with node/npx), choose *one* the following alternatives:
+If you run HFS via its executable file (not as a service, and not with node/npx), choose *one* of the following alternatives:
 
 - Method A: on Admin-panel/Home, click "check for updates", and if a newer version is available, then you can just click "install"
 

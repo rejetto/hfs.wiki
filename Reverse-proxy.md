@@ -1,6 +1,6 @@
 HFS can work *behind* a reverse proxy.
 
-First, be sure you correctly configured this in Admin-panel/Options
+First, make sure you have configured this correctly in the Admin-panel/Options
 
 <img width="326" alt="image" src="https://github.com/user-attachments/assets/b9695607-2d09-4b1a-952d-86a22c9f3840">
 
@@ -36,11 +36,11 @@ You should configure your proxy to do the job, instead. [Try googling](https://w
 
 # Cloudflare
 
-Cloudflare, when used as proxy, has a [limit on upload size](https://community.cloudflare.com/t/max-upload-size/630925).
+Cloudflare, when used as a proxy, has a [limit on upload size](https://community.cloudflare.com/t/max-upload-size/630925).
 To avoid this problem, configure HFS to send uploads in chunks. Find the option in *Admin-panel > Options > Uploads*.
 
 <img width="166" alt="image" src="https://github.com/user-attachments/assets/010fc722-f68e-4a17-ae07-242feb310b60">
-We advice setting it to 100 MB. This option is only available since HFS 0.54.0-alpha2
+We advise setting it to 100 MB. This option has been available since HFS 0.54.0-alpha2
 
 # Make HFS be the proxy
 

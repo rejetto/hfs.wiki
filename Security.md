@@ -7,9 +7,9 @@ While HFS focuses on ease of use, we care about security:
 - No known security problems
 - If a serious security problem is discovered, you will get a warning in the Admin-panel
 
-We are a small project and cannot match the same trust as Apache or the like. Nevertheless, a few security researchers have dedicated some time, and we fixed all security problems that were reported.
+We are a small project and cannot match the same trust as Apache or similar projects. Nevertheless, a few security researchers have dedicated time, and we have fixed all reported security problems.
 
-Some actions you can take for improved security:
+Some actions you can take to improve security:
 - Keep the software updated; HFS by default will automatically notify you about new versions
 - Use [[HTTPS]], preferably with a proper certificate
 - Configure your domain in "Internet" page, and enable "Accept requests only using domain"

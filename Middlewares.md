@@ -4,7 +4,7 @@ This can be inside a plugin, but also directly written into `Admin > Options > S
 
 Language is JavaScript, executed by Node.js. Find API reference in [plugins documentation](https://github.com/rejetto/hfs/blob/main/dev-plugins.md).
 
-A middleware has the form of a function that receives a Context object as a parameter. [The context object](https://github.com/koajs/koa/blob/master/docs/api/context.md) contains all information about the http request and the http response.
+A middleware is a function that receives a Context object as a parameter. [The context object](https://github.com/koajs/koa/blob/master/docs/api/context.md) contains all information about the HTTP request and the HTTP response.
 
 Hint: working *upstream*, body can be undefined on cache hit (304), even if it is a successful request for a file.
 
