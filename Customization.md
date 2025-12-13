@@ -58,6 +58,36 @@ For example, put a file "login.png" into "icons" to customize the login icon.
 
 If you want to customize icons for the files, you may want to take a look at the [file-icons plugin](https://github.com/rejetto/file-icons).
 
+### Changing text
+
+This works only starting with version 3.0.0-beta1
+Let's say you want to change the "Invalid credentials" message; we'll change it to "Bad username or password".
+You should
+1. look for the original text inside the translation file. Since the message we are looking for is english, we'll search for it in the english file: https://github.com/rejetto/hfs/blob/main/src/langs/hfs-lang-en.json
+   We find the row
+```json
+        "login_bad_credentials": "Invalid credentials",
+```
+We need the part before the colon, also know as the *key*, that is `login_bad_credentials`.
+
+2. Open the Admin-panel > Custom HTML, section Script, and add this
+```js
+HFS.customizeText({
+  login_bad_credentials: "Bad username or password",
+})
+```
+
+If your users were already on the page, they need to reload.
+
+In the example above, the customization applies to ALL languages.
+In case you wanted to restrict it to english only, do it like this
+```js
+HFS.customizeText({
+  login_bad_credentials: "Bad username or password",
+}, 'en')
+```
+we just added the 'en' as second parameter.
+
 ## Examples
 
 ### Set a wider list
