@@ -11,7 +11,7 @@ The basic idea is that if you need to make a change, you should use style rules 
 Go to `Admin-panel > Custom HTML` and find the correct section. For example, select the "before login" section and your HTML will be added inside the login dialog, on top.
 There's a "script" section dedicated to JavaScript.
 
-There's no documentation yet on where the sections apply, but hopefully, the names are clear enough.
+Check [[dedicated page for Sections|Customization:-HTML-sections]].
 
 All sections are saved to a file `custom.html` that you can edit with any text editor. The syntax (borrowed from HFS2) consists of each section starting with a line like this
 > [sectionName]
