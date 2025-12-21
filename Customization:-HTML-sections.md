@@ -1,5 +1,5 @@
 This page explains where each Custom HTML section is injected in the HFS frontend.
-Content is stored in `custom.html` (in the same folder of `config.yaml`) with the format:
+Content is stored in `custom.html` (in your CWD) with the format:
 
 ```ini
 [sectionName]
@@ -27,3 +27,39 @@ Notes:
 | `unauthorized` | HTML | Shown instead of the file list when the user is not authorized; also used for HTTP 401 pages. Use `$MESSAGE` to include the default message. |
 | `userPanelAfterInfo` | HTML | In the user panel dialog, after account info and before action buttons. |
 
+## Screenshots
+
+These sections are not visible in the page: `style, script, htmlHead`
+
+### top
+![top section](images/custom-html-top.png)
+
+### bottom
+![bottom section](images/custom-html-bottom.png)
+
+### beforeHeader
+![beforeHeader section](images/custom-html-beforeHeader.png)
+
+### afterHeader
+![afterHeader section](images/custom-html-afterHeader.png)
+
+### afterMenuBar
+![afterMenuBar section](images/custom-html-afterMenuBar.png)
+
+### afterList
+![afterList section](images/custom-html-afterList.png)
+
+### footer
+![footer section](images/custom-html-footer.png)
+
+### afterEntryName
+![afterEntryName section](images/custom-html-afterEntryName.png)
+
+### beforeLogin
+![beforeLogin section](images/custom-html-beforeLogin.png)
+
+### unauthorized
+![unauthorized section](images/custom-html-unauthorized.png)
+
+### userPanelAfterInfo
+![userPanelAfterInfo section](images/custom-html-userPanelAfterInfo.png)
