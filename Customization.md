@@ -53,14 +53,13 @@ To include images you have a few options:
 
 ### Icons
 
-All icons used in the interface (starting with HFS 0.56) can be customized by creating a folder "icons" inside the current working directory (cwd), and putting image files whose name match one in [this list](https://github.com/rejetto/hfs/blob/main/frontend/src/sysIcons.ts).
+All icons used in the interface can be customized by creating a folder "icons" inside the current working directory (cwd), and putting image files whose name match one in [this list](https://github.com/rejetto/hfs/blob/main/frontend/src/sysIcons.ts).
 For example, put a file "login.png" into "icons" to customize the login icon.
 
 If you want to customize icons for the files, you may want to take a look at the [file-icons plugin](https://github.com/rejetto/file-icons).
 
 ### Changing text
 
-This works only starting with version 3.0.0-beta1
 Let's say you want to change the "Invalid credentials" message; we'll change it to "Bad username or password".
 You should
 1. look for the original text inside the translation file. Since the message we are looking for is english, we'll search for it in the english file: https://github.com/rejetto/hfs/blob/main/src/langs/hfs-lang-en.json
