@@ -1,10 +1,9 @@
-HFS 3 customization is very different and not compatible with things made for HFS 2.
-In principle, you can do fewer things because the old system was very easy to break at each update.
-Too much power = too much responsibility.
+HFS 3 customization is entirely different and not compatible with HFS 2.
+The old system was too fragile: user changes often broke updates. You can do less now, but it's much harder to mess things up. Too much power = too much responsibility.
 
 Customization capabilities are work in progress. Feel free to suggest ideas.
 
-The basic idea is that if you need to make a change, you should use style rules (CSS), or sometimes the translation of text. If you need to remove things, still do it with CSS. In some cases even additions can be obtained with CSS, but in most cases you'll want to type the HTML.
+The principle is that if you need to make a change, you should use style rules (CSS), or sometimes the translation of text. If you need to remove things, still do it with CSS. In some cases even additions can be obtained with CSS, but in most cases you'll want to type the HTML.
 
 ## Adding HTML
 
