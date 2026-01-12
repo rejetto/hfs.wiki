@@ -23,3 +23,7 @@ If you don't like that, you can consider excluding the folder with hfs.exe from 
 - Select HFS folder
 
 [Instructions by Microsoft](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26)
+
+## Solution C
+
+I'm experimenting something new: https://github.com/rejetto/hfs/discussions/1154#discussioncomment-15469358
