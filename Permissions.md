@@ -14,6 +14,14 @@ Example 2: if you enter a folder and you don't have SEE permission, you will see
 
 NB: In both examples above, if you have a direct link to files in the folder, you can still use the link to download them.
 
+## Hide specific files in a folder
+
+Remove **SEE** on those files.
+To target only some files inside a folder, you have two options:
+  1) Use **Masks** on the parent folder to hide matching names or patterns.
+     (See: Masks field)
+  2) Add the inner folder (and the specific files) as explicit VFS entries, then set their permissions individually.
+
 # Examples
 
 ## Make folders not accessible by default
