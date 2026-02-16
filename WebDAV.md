@@ -1,4 +1,4 @@
-WebDAV features is still not released. This page is only for future reference.
+WebDAV feature is still not released. This page is only for future reference.
 
 ---
 
