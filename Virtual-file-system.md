@@ -23,10 +23,10 @@ But if permissions are given, then the rule of thumb is that changes done in the
 
 Summing up, a huge difference between operations in the Admin panel and the front-end is that the first will change the VFS, while the latter changes the disk content.
 
-# Order
+# Order (Priority)
 
 The "order" field controls an entry's position in the list. *Higher numbers appear at the top*, lower numbers at the bottom. You can also use negative numbers for the bottom.
 
 Example: if you set order: 2 for one entry and order: 1 for another, the one with 2 will appear first.
 
-Think of it as "priority" or "importance" rather than position
+Think of it as "priority" rather than position.
