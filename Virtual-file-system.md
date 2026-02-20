@@ -25,4 +25,8 @@ Summing up, a huge difference between operations in the Admin panel and the fron
 
 # Order
 
-The "order" field for an entry can be set if you want to force its position to the top or the bottom of the list. A positive number for the top, negative for the bottom. If you set "1" for an entry and "2" for another, the "2" will be the topmost.
+The "order" field controls an entry's position in the list. *Higher numbers appear at the top*, lower numbers at the bottom. You can also use negative numbers for the bottom.
+
+Example: if you set order: 2 for one entry and order: 1 for another, the one with 2 will appear first.
+
+Think of it as "priority" or "importance" rather than position
