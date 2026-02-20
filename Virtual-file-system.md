@@ -30,3 +30,5 @@ The "order" field controls an entry's position in the list. *Higher numbers appe
 Example: if you set order: 2 for one entry and order: 1 for another, the one with 2 will appear first.
 
 Think of it as "priority" rather than position.
+
+It is effective only in the frontend, not in APIs.
