@@ -4,11 +4,11 @@ Who this is for:
 - HFS admins configuring WebDAV access.
 - Users connecting with Explorer/Finder/WebDAV clients.
 
-## Recommended defaults (important)
+## Recommended defaults
 For mixed access scenarios (anonymous + protected resources) we suggest to keep "webdav force login" on, and create a "guest" account with basic permissions. 
 
 Why:
-- Some clients (notably Explorer) can otherwise browse as anonymous (even after you provided credentials) and see the wrong list.
+- Some clients (notably Windows Explorer) can otherwise browse as anonymous even after you provided credentials, and see the wrong list.
 - Forcing auth avoids inconsistent directory views.
 
 ## Quick setup checklist
