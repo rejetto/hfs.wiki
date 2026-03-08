@@ -1,6 +1,6 @@
 This page is focused on getting WebDAV working reliably with real clients (especially Windows Explorer and macOS Finder).
 
-## Who this is for
+Who this is for:
 - HFS admins configuring WebDAV access.
 - Users connecting with Explorer/Finder/WebDAV clients.
 
