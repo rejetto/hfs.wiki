@@ -13,8 +13,7 @@ Why: Some clients (notably Windows Explorer) can otherwise browse as anonymous e
 1. Use HTTPS if possible.
 2. Keep `force_webdav_login: true` unless you have a clear reason not to.
 3. Map users to a path that has the permissions they need.
-4. If users must upload/replace files, ensure path permissions allow that.
-5. Test with one Windows and one macOS client before rollout.
+4. If users must upload/replace files, ensure permissions allow upload and deletion.
 
 ## Client-specific behavior
 
