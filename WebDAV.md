@@ -1,20 +1,14 @@
-WebDAV feature is still not released. This page is only for future reference.
-
----
-
-This page is focused on getting WebDAV working reliably with real clients (especially Windows Explorer and macOS Finder), not on protocol theory.
+This page is focused on getting WebDAV working reliably with real clients (especially Windows Explorer and macOS Finder).
 
 ## Who this is for
 - HFS admins configuring WebDAV access.
 - Users connecting with Explorer/Finder/WebDAV clients.
 
 ## Recommended defaults (important)
-For mixed access scenarios (anonymous + protected resources), keep:
-- `force_webdav_login: true` (default)
-- `webdav_initial_auth: WebDAVFS` (default; only relevant when `force_webdav_login` does not match)
+For mixed access scenarios (anonymous + protected resources) we suggest to keep "webdav force login" on, and create a "guest" account with basic permissions. 
 
 Why:
-- Some clients (notably Explorer/MiniRedir) can otherwise browse as anonymous and see the wrong list, even when account-specific content exists.
+- Some clients (notably Explorer) can otherwise browse as anonymous (even after you provided credentials) and see the wrong list.
 - Forcing auth avoids inconsistent directory views.
 
 ## Quick setup checklist
