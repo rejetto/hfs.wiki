@@ -27,6 +27,15 @@ exports.middleware = ctx => {
 }
 ```
 
+## Don't log some folders
+
+```js
+exports.middleware = ctx => {
+  if (ctx.path.startsWith('/games/')) 
+    ctx.state.dontLog = true
+}
+```
+
 ## Allow only Chrome as browser
 ```js
 exports.middleware = ctx => ctx.get('user-agent').includes('Chrome') || ctx.socket.destroy()
