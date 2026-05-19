@@ -21,3 +21,8 @@ Some internet providers don't give you a public address. Without it, HFS cannot 
 - Use a relay service. This means that your traffic will be relayed through another server, so you will be subject to its limitations. Here are some of these services
   - [ngrok](https://ngrok.com)
   - [telebit](https://telebit.cloud)
+
+## Error "Failed to download geo-ip db"
+
+When geo-ip feature is enabled, HFS tries to download (every month) `https://download.ip2location.com/lite/IP2LOCATION-LITE-DB1.IPV6.BIN.ZIP` ;
+it then unzip it, and renames the bin file to `geo_ip.bin`. You can do this operation manually if necessary.
