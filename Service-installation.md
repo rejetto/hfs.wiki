@@ -1,7 +1,3 @@
-# Updates
-
-Automatic updates are not available for services. This means that you will have to stop the service and update it manually. If you set up your service as `npx -y hfs@latest`, you only need to restart the service.
-
 # HFS binary on Windows
 
 1. download HFS and put it in a folder, for example `C:\hfs` 
