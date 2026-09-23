@@ -49,9 +49,31 @@ Cloudflare provides [instructions for creating and scoping an API token](https:/
 
 The domain's DNS zone must already exist in your DigitalOcean account. Create an API token with the custom scopes **`domain:read`**, **`domain:create`** and **`domain:delete`**, then paste it into HFS's **API token** field. These scopes allow the temporary records to be created and removed; see DigitalOcean's [create](https://docs.digitalocean.com/reference/api/scopes/domain/create/) and [delete](https://docs.digitalocean.com/reference/api/scopes/domain/delete/) scope documentation.
 
+### Additional built-in providers
+
+| Provider | Credentials and setup |
+|---|---|
+| DNSimple | An **account API token**, not a user token. HFS discovers the account ID automatically. See [DNSimple tokens](https://developer.dnsimple.com/v2/#account-tokens-vs-user-tokens). |
+| IONOS | The complete IONOS Hosting **API key**, including its public prefix and secret. HFS finds the zone by name. This entry is for the [IONOS Hosting DNS API](https://developer.hosting.ionos.com/docs/dns), not the separate IONOS Cloud DNS service. |
+| Linode | An API token with read/write access to Domains. The zone must be hosted by Linode/Akamai; HFS discovers its ID. See [Linode API authentication](https://techdocs.akamai.com/linode-api/reference/authentication). |
+| Name.com | Your API **username** and **API token**, for the [Name.com CORE API](https://docs.name.com/guides/authentication). |
+| OVHcloud / OVHcloud Canada | An **application key**, **application secret** and **consumer key** for the selected region. Choose **OVHcloud** for Europe, or **OVHcloud Canada** for Canada. See the permissions below. |
+| Porkbun | An **API key** and **Secret API key**. Also enable API access for each domain in Porkbun's control panel. See [Porkbun setup](https://kb.porkbun.com/article/190-getting-started-with-the-porkbun-api). |
+| Vultr | An **API token** authorized to manage the relevant DNS zones. If API access is restricted by source IP, allow HFS's outgoing IP address. See [Vultr DNS management](https://docs.vultr.com/products/network/dns/management/manage-records). |
+
+For OVHcloud, grant the keys permission to perform these operations for each zone HFS will validate (replace `example.com` with your zone):
+
+```text
+POST   /domain/zone/example.com/record
+DELETE /domain/zone/example.com/record/*
+POST   /domain/zone/example.com/refresh
+```
+
+HFS signs requests, synchronizes with OVHcloud's clock and refreshes the zone after creating or removing records. Keys must belong to the selected region.
+
 ### Other providers
 
-The current implementation includes Cloudflare and DigitalOcean. Plugins can add further providers, which appear as separate entries in the same selector. You can also delegate the validation name to a supported provider as described below.
+Plugins can add further providers, which appear as separate entries in the same selector. You can also delegate the validation name to a supported provider as described below.
 
 Keep API tokens private. HFS stores them in its configuration file, so protect that file and its backups. Leaving a saved credential field blank keeps the current value. If a token expires or is revoked, replace it before the next renewal.
 
@@ -90,7 +112,7 @@ The same validation name serves `example.com` and `*.example.com`. Other names, 
 
 - **HTTP cannot reach HFS:** check public port 80, the domain's DNS records, router forwarding, firewall and any reverse proxy. Alternatively, choose DNS validation.
 - **DNS API request fails:** check that you selected the service actually hosting the DNS zone, and that the token is valid and has permission to create and delete its records.
-- **DNS propagation times out:** check the public DNS records and any validation CNAME. HFS currently waits up to five minutes for its TXT value to appear.
+- **DNS propagation times out:** check the public DNS records and any validation CNAME. HFS normally waits up to five minutes for its TXT value to appear; the IONOS integration allows fifteen minutes.
 - **Provider unavailable or incompatible:** update HFS or reconfigure the provider as indicated. HFS does not silently choose a different provider or discard the current certificate.
 - **TXT cleanup fails:** HFS reports a warning. Check the validation name in your provider's control panel and remove only the stale challenge value, preserving any other values that are still needed.
 
