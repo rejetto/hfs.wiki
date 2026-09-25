@@ -20,25 +20,23 @@ You can start "Task scheduler" on Windows, and "create a basic task" for HFS. If
 
 The process is quite straight-forward and it works on Ubuntu 24.04 LTS:
 
-1. Create a new non-privileged user for hfs and create a directory to use as hfs' cwd: 
+1. Create a new non-privileged user for HFS and a directory for its executable, plugins and data:
 ```
 sudo adduser --system hfs
 sudo mkdir /var/lib/hfs
 ```
-2. Move HFS deliverable files in system directories:
+2. Move the extracted HFS files into this directory:
 ```
-sudo mv hfs /usr/local/bin/
+sudo mv hfs /var/lib/hfs/
 sudo mv plugins/ /var/lib/hfs/plugins
 ```
-3. Change the owner of `/var/lib/hfs`:
+3. Give the HFS user ownership of the directory and its contents:
 ```
-sudo chown hfs:nogroup /var/lib/hfs 
+sudo chown -R hfs:nogroup /var/lib/hfs
 ```
-4. Set capability to hfs executable to open low-numbered ports:
-```
-sudo setcap CAP_NET_BIND_SERVICE=+eip /usr/local/bin/hfs
-```
-5. Create systemd service unit as follows:
+HFS needs write access to its executable's directory to update itself from the Admin panel. Do not make `/usr/local/bin` writable by the HFS user.
+
+4. Create `/etc/systemd/system/hfs.service` as follows. `AmbientCapabilities` allows ports below 1024 (such as 80 and 443) and remains effective after updates, unlike `setcap` on the executable:
 ```
 [Unit]
 Description=HFS
@@ -48,13 +46,14 @@ After=network.target
 Type=simple
 User=hfs
 Restart=always
-ExecStart=/usr/local/bin/hfs --cwd /var/lib/hfs
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+ExecStart=/var/lib/hfs/hfs --cwd /var/lib/hfs
 
 [Install]
 WantedBy=multi-user.target
 ```
 
-6. run `sudo systemctl daemon-reload && sudo systemctl enable hfs && sudo systemctl start hfs && sudo systemctl status hfs`
+5. run `sudo systemctl daemon-reload && sudo systemctl enable hfs && sudo systemctl start hfs && sudo systemctl status hfs`
 
 # HFS binary on MacOS
 
