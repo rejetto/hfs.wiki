@@ -26,6 +26,7 @@ Feel free to contribute writing new content.
 # Advanced
 - [Plugins](Plugins)
 - [Configuration files](https://github.com/rejetto/hfs/blob/main/config.md)
+- [Directory cache](Directory-cache)
 - [Masks field](Masks-field)
 - [Proxy warning](Proxy-warning)
 - [Reverse proxy](Reverse-proxy)
