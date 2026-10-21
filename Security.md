@@ -2,7 +2,7 @@ While HFS focuses on ease of use, security is a top priority:
 
 - HTTPS support
 - Passwords are never stored, and remain private even without HTTPS, thanks to [SRP](https://en.wikipedia.org/wiki/Secure_Remote_Password_protocol)
-- Automated tests, including comprehensive library audits, run on every release
+- Automated tests, including library audits, run on every release
 - No default admin password
 - No known security vulnerabilities
 - If a serious security issue is discovered, you will receive a notification in the Admin-panel and in the console
@@ -23,4 +23,4 @@ We are a small project and cannot match the same trust as Apache or similar proj
 - **Ensure the "antibrute" plugin is active.**
 - **Disable "unprotected admin on localhost."**
 - **Use a VPN** when applicable.
-- **Be cautious with third-party plugins**: Only plugins developed by us are guaranteed secure (official plugins will not trigger security alerts).
+- **Be cautious with third-party plugins**: Plugins developed by us can be trusted, and will not trigger security alerts.
