@@ -36,5 +36,4 @@ Feel free to contribute writing new content.
 - [Service installation](Service-installation)
 - [HFS on Android](HFS-on-Android)
 - [[Get‐list]]
-- [[Antivirus]]
 - [[Security]]
