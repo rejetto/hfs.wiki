@@ -26,3 +26,17 @@ Some internet providers don't give you a public address. Without it, HFS cannot 
 
 When geo-ip feature is enabled, HFS tries to download (every month) `https://download.ip2location.com/lite/IP2LOCATION-LITE-DB1.IPV6.BIN.ZIP` ;
 it then unzip it, and renames the bin file to `geo_ip.bin`. You can do this operation manually if necessary.
+
+## macOS SMB Unicode filenames not working
+
+When HFS runs on macOS and accesses an SMB share, some files with accented or Japanese characters may appear in directory listings but fail to open with `ENOENT` (file not found), even though they open directly on the server.
+
+This can be caused by different Unicode representations of the same visible filename. Normalizing the filename to NFC on the server can resolve this without changing its visible text or the file contents. Simply adding and removing a character does not reliably normalize the name.
+
+On the Windows computer hosting the files, open PowerShell in the affected folder and run:
+
+```powershell
+Get-ChildItem -File | Where-Object { -not $_.Name.IsNormalized() } | ForEach-Object { Rename-Item -LiteralPath $_.FullName -NewName ($_.Name.Normalize()) }
+```
+
+This normalizes file names in the current folder only; it does not include subfolders or hidden files.
