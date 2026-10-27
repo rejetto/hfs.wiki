@@ -41,6 +41,23 @@ vfs:
 
 Reload the Admin page after changing the config. The source must point to a directory that exists inside the container and is readable by HFS.
 
+## Healthcheck
+
+Starting with the refreshed `v3.4.0-rc6` image, Docker checks HTTP responsiveness every 30 seconds, allowing 10 seconds for startup.
+It requests the bundled `/~/frontend/index.html` with HEAD, independently of shared-folder permissions, and requires HTTP 200.
+Three consecutive failures (connection errors, a 3-second timeout, or any other HTTP status) mark the container as unhealthy.
+The check bypasses proxies and uses `127.0.0.1` with `HFS_PORT` (default `80`).
+
+If you change the port via YAML/command line, bind only to another address, or use HTTPS only, override the check with Docker's `--health-cmd` or Compose's `healthcheck.test` to use the appropriate local URL.
+For example, for HTTP on port 8080:
+
+```bash
+--health-cmd 'test "$(curl --noproxy "*" -sSI -o /dev/null -w "%{http_code}" --max-time 3 http://127.0.0.1:8080/~/frontend/index.html)" = 200'
+```
+
+You can disable it with `--no-healthcheck`. Health status alone does not restart the container, and a restart policy only handles container exits, not an unhealthy status.
+Existing containers must be recreated after pulling the refreshed image to acquire the healthcheck.
+
 ## Notes
 
 - When initializing a new configuration without either password variable, the Docker image creates an `admin` account with password `please-change`. Change it immediately!
