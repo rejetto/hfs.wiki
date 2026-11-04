@@ -1,5 +1,3 @@
-> The instructions below describe the stable release. For the upcoming translation-management changes in HFS 3.4 beta, see [HFS 3.4 beta](#hfs-34-beta).
-
 If your language is still not included, [download the English file](https://github.com/rejetto/hfs/blob/main/src/langs/hfs-lang-en.json?raw=true) as a starting point.
 Rename the file by changing the "en" part with [your language's 2-letter code](https://gist.github.com/JamieMason/3748498#file-html-languages-txt) (use the 2+2 letter format only when necessary). E.g.: `hfs-lang-de.json` for German, `hfs-lang-pt-br.json` for Brazilian Portuguese.
 
@@ -47,13 +45,9 @@ If you need to make some changes to the existing translation, your options are
     </script>
     ```
 
-# HFS 3.4 beta
-
-This section describes translation management for the upcoming HFS 3.4 release, currently in beta. The Admin translation upload workflow is under development and may not be available in your beta build yet. It does not apply to the stable 3.3 release.
-
 ## Frontend and Admin translations
 
-HFS 3.4 has separate translations for the **frontend** (the file-browsing interface used by visitors) and the **Admin panel**.
+HFS has separate translations for the **frontend** (the file-browsing interface used by visitors) and the **Admin panel**.
 
 In **Admin-panel → Language**, the two language selectors work independently. Each can use a specific language or respect the browser's language. Built-in languages are already available in these selectors; you do not need to upload them.
 
@@ -61,7 +55,7 @@ The **Uploaded languages** table lists only files you have uploaded. Its **Inter
 
 ## Preparing a file
 
-Start with the appropriate English file from the 3.4 development branch, or with an existing translation for the same interface:
+Start with the appropriate English file from the development branch, or with an existing translation for the same interface:
 
 | Interface | English template | Filename example for Italian |
 | --- | --- | --- |
