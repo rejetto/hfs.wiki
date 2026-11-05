@@ -20,6 +20,10 @@ At the command line you can use `curl -T FILE URL/`, where FILE is the path of t
 
 # API
 
-From any programming language you can make an HTTP request. Using method PUT, the URL must include folder and filename, while the body will contain exactly the content of the file. If you want to use method POST, it will be treated as a form multipart. The URL must include the folder only, with final slash, the name of the field in the form is ignored, while the file name is read from Content-Disposition of the multipart.
+From any programming language you can make an HTTP request.
+
+With PUT, the URL must include the folder and filename, while the body contains exactly the content of the file.
+
+With POST, the request must use `multipart/form-data` and the URL must include only the folder, with a final slash. The form field name is ignored. The filename is read from the `Content-Disposition` header of each multipart file part, not from a top-level request header. A raw `application/octet-stream` request must use PUT instead.
 
 [See reference](https://hfs-3.apidog.io/api-6834193)
