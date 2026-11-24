@@ -22,6 +22,7 @@ When using the search button in the frontend, some extra rules apply:
   - Eg: if you search `.jpg`, .jpg is valid even if present in the middle of the name
   - this happens because `*` is automatically added at the start and end of your text
     - if `|` is used, then `*` is added at start+end of each part
+- Extglob expressions such as !(...) are disabled
 
 # Network masks
 
