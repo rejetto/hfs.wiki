@@ -13,6 +13,8 @@ myfile.txt:
   can_read: false
 ```
 
+> **Renaming and moving files.** Mask permissions apply only while the current name or path matches. In the example above, a user with delete permission can rename `myfile.txt`. If the folder allows downloads, the new name can make the file readable by others. When using a mask to keep files private, consider who can rename or move them.
+
 If you want your rule to target multiple files, you can use [[wildcards]].
 
 Rules on top have priority over bottom rules. Inner rules have priority over parent's rules. A mask can carry any node property, even property "masks".
