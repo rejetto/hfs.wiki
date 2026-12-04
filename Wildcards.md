@@ -12,6 +12,8 @@ Please refer to [specific documentation](https://github.com/micromatch/picomatch
 ## Escaping
 If you need some special character literally, like `(`, you can precede it with a `\`, like this: `\(`
 
+Use `\` only before special characters. Before a letter or a digit it has the meaning it has in regular expressions, e.g. `\d` matches any digit, not the letter `d`.
+
 # Searching for files
 
 When using the search button in the frontend, some extra rules apply:
