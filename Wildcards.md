@@ -25,6 +25,8 @@ When using the search button in the frontend, some extra rules apply:
   - this happens because `*` is automatically added at the start and end of your text
     - if `|` is used, then `*` is added at start+end of each part
 - Extglob expressions such as !(...) are disabled
+- double quotes are ordinary characters (since version 3.5)
+  - Eg: if you search `"my file"`, you'll find only names that contain the quotes too
 
 # Network masks
 
