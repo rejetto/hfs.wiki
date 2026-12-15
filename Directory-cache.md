@@ -75,25 +75,39 @@ HFS applies permissions, masks, virtual names and user-specific visibility to ea
 
 Downloads, ZIP creation and other file operations access the filesystem. The cache can briefly lag behind external changes, so an entry shown in a listing may have changed or disappeared before it is opened.
 
-## Memory and performance example
+## Searching large collections
 
-Large shared trees require memory for their entries and operating-system resources for recursive watching.
+The cache is most useful when people repeatedly search a large collection spread across many folders. HFS can reuse directory listings and file metadata. It still has to check names and send the results, so a search that returns thousands of matches can take longer than one that finds just a few.
 
-With **Enabled and watching** on a local SSD, caching one million files increased HFS's resident memory by **546 MiB**. A recursive filename search took **1.71 seconds** with the directory cache and **2.45 seconds** when bypassing it. The initial scan took **31 seconds**.
+We tested HFS 3.5.0-beta3 with a simulated music library of 10 albums per artist and 20 tracks per album. Each search covered the entire library. For example, finding 500 tracks among a million files meant searching **50,000 albums**.
 
-| Files | Extra resident memory | Extra JS heap | Initial scan | Search bypassing cache | Search using cache |
-| ---: | ---: | ---: | ---: | ---: | ---: |
-| 100,000 | 134 MiB | 45 MiB | 10.0 s | 0.38 s | 0.24 s |
-| 500,000 | 321 MiB | 217 MiB | 12.9 s | 1.07 s | 0.83 s |
-| 1,000,000 | 546 MiB | 437 MiB | 31.0 s | 2.45 s | 1.71 s |
+| System | Files searched | Matches | Bypassing cache | Using cache |
+| --- | ---: | ---: | ---: | ---: |
+| Windows 11 VM | 100,000 | 50 | 7.38 s | 0.97 s |
+| Windows 11 VM | 100,000 | 20,000 | 9.96 s | 2.88 s |
+| macOS | 100,000 | 50 | 0.61 s | 0.34 s |
+| macOS | 100,000 | 20,000 | 1.49 s | 0.88 s |
+| macOS | 1,000,000 | 500 | 6.85 s | 4.38 s |
 
-Use the resident memory column (RSS) for capacity planning. It includes the JavaScript heap, so don't add the two columns. The cache retained about 460 bytes of heap per entry in the larger tests. File sizes matter less than the number of entries, the length of their names and the directory structure.
+### What does it cost?
+
+With **Enabled and watching**, HFS scans the library once at startup and keeps the listings in memory. The table shows how much extra RAM HFS used after the scan.
+
+| System | Files | Initial scan | Extra RAM (RSS) |
+| --- | ---: | ---: | ---: |
+| Windows 11 VM | 100,000 | 16.9 s | 333 MiB |
+| macOS | 100,000 | 2.8 s | 140 MiB |
+| macOS | 1,000,000 | 29.4 s | 613 MiB |
+
+These are examples for one directory layout. In earlier tests with 1,000 files per folder on the Mac, the time savings were smaller. The number of folders, filename lengths, storage and operating system all affect the results. Memory use can be higher during a scan.
 
 <details>
 <summary>How we measured</summary>
 
-Each value is the median of three fresh HFS 3.5.0-beta3 processes on an Apple M1 Max with 32 GB of RAM, macOS 27.2.1 and Node.js 24.23.0. Each subfolder contained 1,000 empty files with 15-character names. We measured the increase from the same process with caching disabled, after garbage collection at both points. These are steady-state memory measurements. Peak usage during a scan can be higher.
+We used a local SSD on an Apple M1 Max with 32 GB of RAM. The macOS tests ran natively with Node.js 24.23.0. The Windows 11 ARM64 tests ran in Parallels with 8 GB of RAM and Node.js 24.18.0, using the VM's own virtual disk. Compare the two search times within each row. The systems have different resources.
 
-After the scan, we searched for one filename present in every subfolder using `get_file_list`, once with `cache: "no"` and once with the default settings. We alternated which search ran first and checked that both returned identical paths. The OS filesystem cache was warm in both cases. Timings varied, and one of the nine searches was slower with the HFS cache. Network shares, other operating systems and other search patterns can give different results.
+The files were empty. After the initial scan, we timed recursive filename searches via `get_file_list` on localhost, including receipt and parsing of the full JSON response. We compared the default request with `cache: "no"` and checked all returned paths against the generated library. The OS filesystem cache was warm.
+
+Each HFS process ran a warm-up pair per query followed by two timed pairs in opposite orders. Each search time is the median of six measurements on macOS (three HFS processes) or four on Windows (two processes). We excluded a separate Windows run that overlapped with file creation on the host. Scan times and increases in resident memory are medians across the same processes. We measured memory before enabling the cache and after the scan, with garbage collection at both points.
 
 </details>
